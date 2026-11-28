@@ -8,7 +8,7 @@ chaque nouvelle offre détectée.
 
 **[Voir la page de consultation (plus agréable à lire)](https://nathan-nlb.github.io/vie-watcher/)**
 
-Dernière vérification : **29/11/2026 00:01:10**, 98 offre(s) actuellement en ligne.
+Dernière vérification : **29/11/2026 00:09:58**, 97 offre(s) actuellement en ligne.
 
 Clique sur une offre ci-dessous pour dérouler la fiche de poste complète.
 
@@ -5674,42 +5674,6 @@ Fluency in English and a good knowledge of Italian, both written and spoken.
 Strong interpersonal and communication skills.
 Proactive attitude and natural inclination towards a cross-border/cross-functional team-based in a
 collaborative environment.
-
-</details>
-
-<details>
-<summary><strong>Business analyst Commodity markets (H/F)</strong> · ACE ORGA LAB · GENEVE, SUISSE · 4 157,65 €/mois</summary>
-
-- **Entreprise :** ACE ORGA LAB
-- **Lieu :** GENEVE, SUISSE
-- **Indemnité :** 4 157,65 €/mois
-- **Durée de la mission :** 18 mois (Du 1 janv. 2027 au 1 juil. 2028)
-- **Publiée le :** 29/10/2026
-- **Lien vers l'offre :** [https://mon-vie-via.businessfrance.fr/offres/244645](https://mon-vie-via.businessfrance.fr/offres/244645)
-
-**Description du poste**
-
-As an intermediate Business analyst in the functional IT practice, you will be responsible for:
-- Understanding the activity of our clients: financial markets, Gas and power market
-- Knowing front, middle and back-office software as a user
-- Following clients’ workshops
-- Proposing IT specifications on new activities, new deals or regulations and delivering those specifications to the IT developing team
-- Controlling new versions and testing results
-- Dealing with reporting duties both for the clients and the firm
-- Participating to functional transversal meetings and finding new IT solutions with managers
-
-**Profil recherché**
-
-What do You have?
-
-• Ideally an engineering degree in a European School or University
-• Financial Mathematics expertise, Kwowledge of financial markets and Greeks
-• An experience of IT Project on the functional side
-• Expertise in IT methods such as Scrum method or UML
-• Some knowledge of French would be an advantage
-• Excellent interpersonal and communication skills, both oral and written in English
-• Excellent organisation and planning skills
-• A keen ability to resolve issues and meet tight deadlines
 
 </details>
 
