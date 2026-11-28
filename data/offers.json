@@ -563,23 +563,9 @@
     "activitySectorOfferId": 0,
     "levelStudyIds": null,
     "specialization": [
-      "9",
-      "259"
+      "[\"9\",\"259\"]"
     ],
-    "specializations": [
-      {
-        "specializationId": "9",
-        "specializationParentId": "19",
-        "specializationLabel": "Contrôle de Gestion",
-        "specializationLabelEn": "Management Auditing"
-      },
-      {
-        "specializationId": "259",
-        "specializationParentId": "19",
-        "specializationLabel": "Finance",
-        "specializationLabelEn": "Finance"
-      }
-    ],
+    "specializations": null,
     "missionDescription": "🚀 Ready to launch your international career and make a real impact from day one?\n\nJoin Mersen, a global expert in electrical power and advanced materials, and take part in the financial transformation of one of our key industrial sites in Europe.\n\n📍 Location: Kaposvár, Hungary\n 📅 Duration: 12 to 24 months\n 🎓 Target profile: Recent graduate or early-career professional in Finance, Controlling, Business Analytics or related field\n\nYour mission\n\nAs a Junior Operational Controller, you will support the modernization of financial processes and performance management tools in a dynamic manufacturing environment.\n\nYou will play an active role in the continuous improvement of industrial controlling practices and contribute to strategic transformation projects, including the preparation of the site for the future deployment of the Group ERP system.\n\nWhat you will do\n\n✅ Analyze manufacturing costs and identify performance improvement opportunities\n\n✅ Support the deployment of Group cost accounting standards\n\n✅ Develop and monitor operational KPIs and reporting tools\n\n✅ Partner with Finance, Operations and Production teams to support decision-making\n\n✅ Contribute to ERP implementation readiness and data quality initiatives\n\n✅ Improve reporting reliability and business performance monitoring\n\nWhy join us?\n\n🌍 Gain valuable international experience within a global industrial group\n\n📈 Develop expertise in Industrial Controlling and Financial Performance Management\n\n🚀 Contribute to high-impact transformation projects\n\n🤝 Work closely with cross-functional and international teams\n\n📊 Strengthen your analytical, financial and business partnering skills",
     "creationDate": "2026-11-26T16:40:16Z",
     "missionStartDate": "2027-02-01T00:00:00",
@@ -1249,16 +1235,9 @@
     "activitySectorOfferId": 0,
     "levelStudyIds": null,
     "specialization": [
-      "3"
+      "[\"3\"]"
     ],
-    "specializations": [
-      {
-        "specializationId": "3",
-        "specializationParentId": "19",
-        "specializationLabel": "Actuariat",
-        "specializationLabelEn": "Actuarial activities"
-      }
-    ],
+    "specializations": null,
     "missionDescription": "The L&H Actuarial Data Scientist applies statistical modelling, predictive analytics, AI and automation to solve Life & Health insurance and reinsurance challenges. The role focuses on translating business and actuarial questions into robust analytical solutions that support pricing, underwriting, experience analysis, assumption setting, portfolio management, and decision-making. \nWorking within a cross-functional team of actuaries, underwriters, data scientists and technology colleagues, the successful candidate will contribute hands-on to regional and global initiatives. These include predictive-modelling projects as well as the redesign and augmentation of insurance workflows through automation, AI-assisted decision support and advanced analytical solutions. The objective is not only to develop models, but also to embed analytical capabilities into business processes to improve efficiency, consistency and decision-making.\n\nApproach\n\tSupport Life & Health business activities in the APAC region but also globally.\n\tDevelop and apply statistical, predictive and machine-learning models to support Life & Health insurance and reinsurance activities, translating analytical results into actionable business insights and recommendations.\n\tDemonstrate autonomy in selecting appropriate methodologies and analytical approaches based on business needs.\n\tApply coding and analytical best practices to ensure robust, reproducible and maintainable solutions.\n\nProjects\n\tBe a hands-on contributor in the delivery of analytics and business transformation projects.\n\tLead or contribute to predictive modelling initiatives across pricing, underwriting, claims, experience analysis and risk assessment.\n\tContribute to the enhancement and transformation of insurance processes through advanced analytics, AI-enabled solutions and automation.\n\tCollaborate closely with actuaries, underwriters, business stakeholders and technology teams to deliver practical business solutions.\n\n\nR&D\n\tCollaborate with SCOR's global analytics community and contribute to research initiatives and knowledge sharing.\n\tConduct proof-of-concept work to evaluate new modelling approaches, analytical techniques and data sources.\n\tContribute to the development of analytical methodologies and best practices, including areas such as model interpretability, survival modeling,…\n\nCommunication\n\tPresent analytical results and recommendations clearly to technical and non-technical stakeholders.\n\tProduce high-quality documentation, visualizations and reports to support decision-making.\n\tContribute to training and knowledge-sharing activities within the Data Analytics community.\n\nCompliance\n\tAdhere to all Information Security policies and best practices, including security awareness training and other information protection initiatives\n\tBe fully compliant with GDPR and other local data protection legislation \n\tBe aware of regulatory and reputational risk when developing consumer-facing AI tools and suggest ways of mitigating these",
     "creationDate": "2026-11-24T16:14:46Z",
     "missionStartDate": "2027-04-01T00:00:00",
@@ -1424,16 +1403,9 @@
     "activitySectorOfferId": 0,
     "levelStudyIds": null,
     "specialization": [
-      "259"
+      "[\"259\"]"
     ],
-    "specializations": [
-      {
-        "specializationId": "259",
-        "specializationParentId": "19",
-        "specializationLabel": "Finance",
-        "specializationLabelEn": "Finance"
-      }
-    ],
+    "specializations": null,
     "missionDescription": "Reviewing investment recommendations and implementing them in consultation with advisors \nConducting ex-ante investment limit checks, entering and forwarding orders to the group’s internal trading desks, and monitoring execution quality\nRecording and maintaining investment restrictions in accordance with client specifications, and coordinating with Risk Control regarding compliance with investment limits \nLiquidity management for all funds\nServing as the point of contact for onboarding new advisors and external portfolio managers in close collaboration with client relationship managers and the legal department\nContributing to outsourcing control, particularly in monitoring outsourced portfolio management activities\nSupport with regulatory and administrative tasks in day-to-day operations\nParticipation in projects aimed at optimizing, digitizing, and automating processes",
     "creationDate": "2026-11-23T15:38:54Z",
     "missionStartDate": "2027-03-01T00:00:00",
@@ -4910,16 +4882,9 @@
     "activitySectorOfferId": 0,
     "levelStudyIds": null,
     "specialization": [
-      "259"
+      "[\"259\"]"
     ],
-    "specializations": [
-      {
-        "specializationId": "259",
-        "specializationParentId": "19",
-        "specializationLabel": "Finance",
-        "specializationLabelEn": "Finance"
-      }
-    ],
+    "specializations": null,
     "missionDescription": "Envie de lancer votre carrière dans un environnement international et stimulant ?\n Rejoignez SII et vivez une expérience humaine et technologique unique !\n\n🚀 LE CONTEXTE\nAu sein de l’équipe Finance de SII Allemagne, basée à Augsburg, vous accompagnez la transformation de la fonction finance.\nVotre objectif : réduire les tâches manuelles, automatiser les processus et améliorer la qualité des données, notamment grâce à Power BI et à l’IA. Vous travaillez en lien étroit avec le contrôle de gestion interne.\nLe poste sera basé à Augsburg, de préférence. Un poste basé à Munich est également possible, avec au moins un jour par semaine sur site à Augsbourg (à environ une heure de route de Munich).\n\n🎯 VOS MISSIONS\n1. Optimisation des processus finance\n· Améliorer les processus dans l’ERP IFS.\n· Optimiser les processus comptables.\n· Documenter et standardiser les procédures.\n\n2. Automatisation et reporting\n· Automatiser les contrôles financiers et les tâches manuelles liées au processus de clôture, en s'appuyant sur des outils tels que l'IA, Power Automate, etc.\n· Développer les outils de reporting et de pilotage sous Power BI et Microsoft Fabric.\n\n3. Qualité des données\n· Garantir la qualité et la cohérence des données entre les outils (HubSpot et outils internes).\n· [Mettre en place des contrôles de cohérence automatisés.]",
     "creationDate": "2026-11-12T12:30:52Z",
     "missionStartDate": "2027-02-01T00:00:00",
