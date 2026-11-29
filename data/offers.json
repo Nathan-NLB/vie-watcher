@@ -1102,23 +1102,9 @@
     "activitySectorOfferId": 0,
     "levelStudyIds": null,
     "specialization": [
-      "144",
-      "259"
+      "[\"144\",\"259\"]"
     ],
-    "specializations": [
-      {
-        "specializationId": "144",
-        "specializationParentId": "24",
-        "specializationLabel": "Big Data & Data Sciences",
-        "specializationLabelEn": "Data mining & analyst"
-      },
-      {
-        "specializationId": "259",
-        "specializationParentId": "19",
-        "specializationLabel": "Finance",
-        "specializationLabelEn": "Finance"
-      }
-    ],
+    "specializations": null,
     "missionDescription": "Chez Parker, nous jouons un rôle essentiel dans les applications qui changent notre monde. Nous sommes présents dans presque tout ce qui bouge. Grâce à notre large éventail de technologies, y compris dans le domaine des technologies propres, nous aidons nos clients à résoudre leurs problèmes d'ingénierie les plus complexes. \r\n\r\nDans le cadre du développement et de l’optimisation de la stratégie pricing, le/la Analyste Pricing accompagnera le Pricing Manager de la Division, en étroite collaboration avec les équipes marketing et commerciales, dans ses missions quotidiennes, le déploiement des projets pricing et le suivi de la performance.\r\n\r\nMissions principales : \r\n\r\nSupport au processus pricing\r\n•\tContribuer aux réponses aux appels d’offres et demandes de cotation clients.\r\n•\tRéaliser des analyses de prix et de rentabilité afin d’identifier des opportunités d’optimisation et proposer des plans d’action adaptés.\r\n•\tAnalyser le positionnement prix, l’environnement concurrentiel et recommander des ajustements tarifaires.\r\n\r\nSupport aux projets pricing\r\n•\tStructuration tarifaire\r\nContribuer aux projets d’harmonisation et de consolidation des listes de prix ainsi qu’à l’alignement des niveaux de remise par client. Participer à la préparation et au déploiement des communications internes et externes liées aux évolutions tarifaires.\r\n•\tProduits cœur de gamme\r\nParticiper à l’optimisation de la stratégie tarifaire des produits cœur de gamme, en lien avec les équipes marketing, commerciales et finance.\r\n\r\nSuivi de la performance\r\n•\tParticiper à la mise à jour, à l’analyse et à la diffusion des indicateurs de performance pricing.\r\n•\tContribuer à la définition et au déploiement des plans d’action associés.",
     "creationDate": "2026-11-25T16:47:25Z",
     "missionStartDate": "2027-02-01T00:00:00",
@@ -1704,30 +1690,9 @@
     "activitySectorOfferId": 0,
     "levelStudyIds": null,
     "specialization": [
-      "5",
-      "9",
-      "318"
+      "[\"5\",\"9\",\"318\"]"
     ],
-    "specializations": [
-      {
-        "specializationId": "5",
-        "specializationParentId": "19",
-        "specializationLabel": "Audit",
-        "specializationLabelEn": "Auditing"
-      },
-      {
-        "specializationId": "9",
-        "specializationParentId": "19",
-        "specializationLabel": "Contrôle de Gestion",
-        "specializationLabelEn": "Management Auditing"
-      },
-      {
-        "specializationId": "318",
-        "specializationParentId": "19",
-        "specializationLabel": "Finance d'entreprise",
-        "specializationLabelEn": "Finance d'entreprise"
-      }
-    ],
+    "specializations": null,
     "missionDescription": "Vous avez une première expérience solide en contrôle de gestion, l'IA et les nouvelles technologies vous passionnent, et vous voulez donner une longueur d'avance à votre carrière ?\n\nChez DataVizX, nous améliorons la performance des entreprises par des approches modernes et novatrices : tableaux de bord de nouvelle génération, agents IA, revues de gestion automatisées. Forts de notre savoir-faire, nous vous apprendrons à maîtriser ces outils à un niveau avancé, à les mettre au service de nos clients et à communiquer avec des directeurs généraux, des directeurs financiers, des directions métiers et des conseils d'administration. Votre expertise en contrôle de gestion pour socle, l'IA au cœur, les fondamentaux de la BI en appui : vous réunirez le meilleur des trois mondes.\n\n• V.I.E de 12 mois, renouvelable une fois (24 mois au maximum), à partir du 1er février 2027\n• Possibilité de CDI à l'issue du V.I.E\n• Bruxelles, dans les locaux de TotalEnergies\n• Équipement fourni : ordinateur portable, téléphone portable et tous les outils nécessaires à votre mission\n• Télétravail possible, selon des conditions à négocier après le premier mois\n\nLE POSTE\n\nVous êtes le référent finance de nos projets, spécialiste des nouvelles technologies : vous mettez votre maîtrise du contrôle de gestion et de nos outils d'IA et de BI au service de la performance de nos clients.\n\n• Présentation et validation : vous présentez nos solutions à nos clients et vous validez avec eux, et avec nos équipes, la justesse des totaux et des indicateurs.\n• L'IA appliquée à la finance : vous utilisez l'IA au quotidien dans votre travail, vous faites la démonstration de nos solutions d'automatisation IA et d'analyse BI à nos clients et vous apportez votre regard métier pour les rendre toujours plus pertinentes.\n• Garant de la qualité : rien ne part chez un client sans votre contrôle.\n• Formateur : vous formez des équipes financières à l'IA et à la BI, en visio, dans le cadre de notre certification Qualiopi.\n• Bâtisseur : vous nous aidez à définir les indicateurs pertinents pour chaque métier, et vos idées d'analyses enrichissent nos solutions au service de tous nos clients.\n\nVous êtes épaulé au quotidien : notre équipe technique prend en charge les développements avancés, et vous apportez la connaissance métier, le sens des chiffres et la relation client.\n\nCE QUI REND CE POSTE UNIQUE\n\nDans un grand groupe, un V.I.E en contrôle de gestion suit souvent une seule entité et un seul reporting. Chez nous, vous travaillez pour de nombreuses entreprises, face à leurs dirigeants, avec des outils d'IA que très peu de financiers utilisent encore.\n\nDe la suite Office à Power BI, en passant par une pratique maîtrisée et certifiée de l'IA, vous apprendrez à automatiser et à sécuriser les tâches de votre métier. Ce qui prend des jours à beaucoup de contrôleurs, vous saurez le faire en quelques heures, avec des chiffres vérifiés.\n\n• Une entreprise à la pointe de la technologie : assistants d'analyse multilingues, données des clients croisées avec des données publiques, une quinzaine de solutions prêtes à l'emploi, lisibles sur ordinateur, tablette et téléphone. Nous livrons un tableau de bord complet en quelques jours, là où il faut habituellement un mois.\n• Le CES de Las Vegas : après Accountex 2025 et le CES 2026, nous serons de nouveau à Las Vegas en janvier 2027. Vous pourrez nous accompagner pour l'édition 2028.\n• Le fondateur en direct : vous échangez chaque jour avec le fondateur de DataVizX et apprenez au plus près de celui qui conçoit nos solutions.\n• Des secteurs très variés : automobile, aviation, promotion immobilière, mandataires, industrie, dispositifs fiscaux, location, magasins, salles de sport, bailleurs sociaux. Vos connaissances y seront précieuses, et vous découvrirez une diversité de métiers rare en début de carrière.\n• Des missions dès votre arrivée : vous intervenez sur des projets clients dès les premières semaines, accompagné par nos équipes, puis vous gagnez rapidement en autonomie et prenez en charge votre propre portefeuille de clients. Votre formation se poursuit au fil des projets.\n• Au terme de votre mission : une triple compétence en finance, IA et BI, des certifications Claude, OpenAI, Microsoft et Sage prises en charge par DataVizX, et un profil rare, recherché par les directions financières comme par les cabinets de conseil internationaux.\n\nBRUXELLES, UN TREMPLIN EUROPÉEN\n\n• Hébergé chez TotalEnergies : grâce à notre partenariat avec le groupe, vous travaillez dans un cadre moderne et cosmopolite, au contact d'équipes du monde entier.\n• Au cœur de l'Europe : la capitale des institutions européennes, où français, néerlandais et anglais se côtoient, à quelques heures de train de Paris, Londres et Amsterdam.\n• Notre représentant en Belgique : formations, présentations, premiers clients belges, vous incarnez notre développement local.\n\nÀ PROPOS DE DATAVIZX\n\nDepuis 2022, DataVizX a accompagné 40 entreprises en France, en Espagne et aux Antilles. Organisme de formation certifié Qualiopi, nous intervenons auprès des directions générales et financières, de la conception de leurs tableaux de bord à l'automatisation de leurs analyses. Notre fondateur, Serge Barros Chaves, porte l'innovation de DataVizX et la relation avec nos clients.\n\nCE QUI FAIT RÉUSSIR CHEZ NOUS\n\nNous sommes une équipe internationale et exigeante : le fondateur partage son temps entre la Guadeloupe et Bordeaux, notre équipe technique travaille en anglais. Ce que nous attendons, concrètement :\n\n• Des résultats, pas de la présence : nous jugeons sur ce qui est livré, dans les délais annoncés. Un délai est un engagement, pas une indication.\n• La rigueur : un chiffre présenté à un client est vérifié et rapproché de sa source. Un document qui part est relu, sans approximation.\n• L'initiative : face à un problème, vous cherchez, vous testez, avec nos outils d'IA en premier, et vous arrivez avec une solution plutôt qu'avec une question.\n• La transparence : chaque jour, un point écrit sur ce qui est fait, ce qui bloque et ce qui suit. Un sujet bloqué se signale le jour même, pas trois semaines plus tard.\n• L'autonomie : sans manager sur place, vous organisez vos journées, vous allez chercher l'information et vous tenez vos engagements.\n• L'exigence de qualité : nos clients reçoivent des livrables haut de gamme. Un travail « à peu près » est un travail à refaire.\n• Une image professionnelle : tenue professionnelle et caméra allumée en visio. Face à des dirigeants, vous êtes le visage de DataVizX.\n\nCe poste n'est pas fait pour vous si vous attendez des consignes détaillées pour avancer, si vous préférez la réflexion à la livraison, ou si vous voyez la qualité comme une option.\n\nCOMMENT NOUS REJOINDRE\n\nNotre processus est court et concret : il vous permet de découvrir le poste autant qu'il nous permet de vous connaître.\n\n1. Votre candidature sur la plateforme V.I.E de Business France : votre CV et une lettre de motivation qui explique en quoi votre expérience correspond au poste proposé.\n2. Un premier échange avec le fondateur : en visio, ou en personne à Bordeaux selon le calendrier.\n3. Une mise en situation sur un cas réel anonymisé : vous présentez votre analyse comme vous le feriez devant un client, puis vous la résumez par écrit.\n\nAu cours du processus, vous recevrez une démonstration de nos solutions. Chaque candidature reçoit une réponse, et notre décision est prise au plus tard fin novembre 2026.",
     "creationDate": "2026-10-26T04:19:14Z",
     "missionStartDate": "2027-02-01T00:00:00",
@@ -1949,16 +1914,9 @@
     "activitySectorOfferId": 0,
     "levelStudyIds": null,
     "specialization": [
-      "259"
+      "[\"259\"]"
     ],
-    "specializations": [
-      {
-        "specializationId": "259",
-        "specializationParentId": "19",
-        "specializationLabel": "Finance",
-        "specializationLabelEn": "Finance"
-      }
-    ],
+    "specializations": null,
     "missionDescription": "Job Summary: \n\n\n\nReporting to the Head of Finance Transformation North America, the VIE Finance Transformation Analyst- AI & Emerging Tech is a high-impact, forward-looking role designed to lead the integration of Artificial Intelligence within the Finance function.\n\nAs the AI lead for the US Finance Transformation team, the incumbent is responsible for enforcing standard Airbus Finance Transformation Strategies while pioneering \"Agentic Finance\"—the use of AI agents, Large Language Models (LLMs), and machine learning to automate complex workflows. This role transcends traditional reporting, focusing on building the Future of Finance by identifying, developing, and scaling AI use cases that drive operational excellence across North America.\n\n\n\nThe person will also be responsible for ensuring that the company’s financial systems and processes comply with relevant laws and regulations and plays a critical role in maintaining the integrity and legal compliance of the financial operations.\n\nThey will ensure the full lifecycle of projects by following the Airbus project management methodology and will be responsible for delivering the solutions through to entry into service. This role will interact with all the Airbus Functions including Procurement, Digital, Customer Services, Logistic, Production, Human-Resources and with multiple Stakeholders.",
     "creationDate": "2026-11-23T10:24:49Z",
     "missionStartDate": "2027-02-01T00:00:00",
@@ -5232,16 +5190,9 @@
     "activitySectorOfferId": 0,
     "levelStudyIds": null,
     "specialization": [
-      "259"
+      "[\"259\"]"
     ],
-    "specializations": [
-      {
-        "specializationId": "259",
-        "specializationParentId": "19",
-        "specializationLabel": "Finance",
-        "specializationLabelEn": "Finance"
-      }
-    ],
+    "specializations": null,
     "missionDescription": "Envie de lancer votre carrière dans un environnement international et stimulant ?\n Rejoignez SII et vivez une expérience humaine et technologique unique !\n\n🚀 LE CONTEXTE\nAu sein de l’équipe Finance de SII Allemagne, basée à Augsburg, vous accompagnez la transformation de la fonction finance.\nVotre objectif : réduire les tâches manuelles, automatiser les processus et améliorer la qualité des données, notamment grâce à Power BI et à l’IA. Vous travaillez en lien étroit avec le contrôle de gestion interne.\nLe poste sera basé à Augsburg, de préférence. Un poste basé à Munich est également possible, avec au moins un jour par semaine sur site à Augsbourg (à environ une heure de route de Munich).\n\n🎯 VOS MISSIONS\n1. Optimisation des processus finance\n· Améliorer les processus dans l’ERP IFS.\n· Optimiser les processus comptables.\n· Documenter et standardiser les procédures.\n\n2. Automatisation et reporting\n· Automatiser les contrôles financiers et les tâches manuelles liées au processus de clôture, en s'appuyant sur des outils tels que l'IA, Power Automate, etc.\n· Développer les outils de reporting et de pilotage sous Power BI et Microsoft Fabric.\n\n3. Qualité des données\n· Garantir la qualité et la cohérence des données entre les outils (HubSpot et outils internes).\n· [Mettre en place des contrôles de cohérence automatisés.]",
     "creationDate": "2026-11-12T12:30:52Z",
     "missionStartDate": "2027-02-01T00:00:00",
@@ -7763,83 +7714,6 @@
     "dateCandidature": null
   },
   {
-    "id": 247688,
-    "organizationName": "9S58",
-    "missionTitle": "AUDIT/ contrôle de gestion /  Financements et modèles économiques (H/F)",
-    "missionDuration": 12,
-    "viewCounter": 0,
-    "candidateCounter": 0,
-    "missionType": "VIE",
-    "missionTypeEn": "VIE",
-    "organizationPresentation": "",
-    "organizationUrlImage": "",
-    "organizationImage": null,
-    "organizationPathImage": null,
-    "pathImage": null,
-    "image": null,
-    "activitySectorN1": null,
-    "activitySectorN2": null,
-    "activitySectorN3": null,
-    "activitySectorN1Id": 0,
-    "ca": null,
-    "effectif": 0,
-    "effectifFiscal": "1",
-    "effectifInd": "1",
-    "effectifConso": "1",
-    "organizationCountryCounter": "0",
-    "organizationExpertise": null,
-    "cityAffectationId": 0,
-    "cityName": "ABIDJAN",
-    "cityNameEn": "ABIDJAN",
-    "activitySectorOfferId": 0,
-    "levelStudyIds": null,
-    "specialization": [
-      "5",
-      "8"
-    ],
-    "specializations": [
-      {
-        "specializationId": "5",
-        "specializationParentId": "19",
-        "specializationLabel": "Audit",
-        "specializationLabelEn": "Auditing"
-      },
-      {
-        "specializationId": "8",
-        "specializationParentId": "19",
-        "specializationLabel": "Comptabilité - Gestion",
-        "specializationLabelEn": "Accounting - Management"
-      }
-    ],
-    "missionDescription": "Contexte de la mission : \r\nWinwin Afrique est une entreprise qui fait  du sport et de la culture des leviers pour le développement économique et social en Afrique.  \r\nEn Côte d’Ivoire, nous opérons pour le compte du gouvernement, dans le cadre d’un contrat de coopération franco-ivoirien, un projet développement d’infrastructures socio sportives qui se présente autour de 3 grands axes :\r\n- Un programme de construction qui vise à bâtir des complexes sportifs multifonctionnels sur 91 communes réparties sur tout le pays.\r\n- Un programme de développement autour des thématiques de la santé, de l’innovation sociale et du développement durable où les acteurs locaux, associations et ONG sont appelés à animer les espaces qui leur sont réservés\r\n- Un système d’exploitation autonome qui développe des activités génératrices de revenus. \r\n\r\nLe premier centre a été inauguré en 2019, à Abidjan sur la commune de Koumassi, par le Président Macron et le vice-président Duncan avec de nombreuses autorités françaises et ivoiriennes. Trois autres complexes ont été inaugurés en 2024. Les AGORAS sont exploitées par notre filiale ivoirienne, Ivoire AGORA. \r\n\r\n4 autres complexes sortiront de terre entre décembre 2026 et avril 2027. L’entreprise doublera de taille durant cette période passant de 80 à plus de 120 collaborateurs. Pour poursuivre la montée en puissance du programme et structurer l’organisation et le fonctionnement commun de ces AGORAS, WWA recherche un.e auditeur chargé du contrôle de gestion, des modèles économiques et du suivi des financements.\r\n\r\n\r\n\r\n\r\nMissions principales\r\n\r\n\r\nAudit et de contrôle et de gestion :\r\n\r\n- Analyser les processus administratifs et financiers existants.\r\n- Optimiser les procédures et outils existants  (doublement des sites en exploitation / développement sur toute la Côte d’Ivoire)  \r\n- Contrôle budgétaire \r\n- Suivi des indicateurs de performance sur chacun des sites (de 4 à 8 en 2026, puis 11 en 2027).\r\n- Mise en place et formation des équipes d’audit et de contrôle de gestion \r\n\r\n\r\nDéveloppement du modèle économique \r\n- Stratégie de développement des revenus et ressources des AGORAS \r\n- Suivi et développement des investissements et des partenariats \r\n\r\nReporting et suivi des financements :\r\n- Consolidation des données administratives et financières pour alimenter les rapports destinés au Trésor/ Bercy et aux partenaires.\r\n- Ouverture à  des modèles de financement complémentaires pour la construction d’une nouvelle tranche de 10 AGORAS",
-    "creationDate": "2026-10-29T08:52:36Z",
-    "missionStartDate": "2027-02-01T00:00:00",
-    "missionEndDate": "2028-02-01T00:00:00",
-    "startBroadcastDate": "2026-10-29T00:00:00",
-    "durationBroadcast": 30,
-    "endBroadcastDate": "2026-11-28T00:00:00",
-    "organizationId": 0,
-    "missionProfile": "Formation : Bac+5 en gestion, audit, finance, administration des entreprises ou équivalent.\nExpérience : Une première expérience en gestion administrative ou financière\nCompétences techniques :\nExcellente maîtrise d’Excel et des outils de gestion.\nConnaissances en comptabilité, suivi budgétaire et contrôle de gestion.\nQualités personnelles :\nRigueur, organisation et esprit d’analyse\nCapacité à travailler avec une équipe multiculturelle \nSens de l’initiative et adaptabilité\nLangues : Français courant",
-    "countryId": "CI",
-    "countryName": "COTE D'IVOIRE",
-    "countryNameEn": "COTE D'IVOIRE",
-    "reference": "VIE247688",
-    "contactFirstName": "",
-    "contactLastName": "",
-    "contactCivility": "",
-    "contactName": "Monsieur Régis CHARPENTIER",
-    "indemnite": 2541.92,
-    "teleworkingAvailable": false,
-    "socialReach": true,
-    "idMotifDesactivationOffre": 0,
-    "contactEmail": "rcharpentier@winwinafrique.com",
-    "cityAffectation": "",
-    "idNomenclatureSecteur": null,
-    "externalJobId": "",
-    "contactURL": "",
-    "dateCandidature": null
-  },
-  {
     "id": 247606,
     "organizationName": "AEW",
     "missionTitle": "V.I.E. - 12 months - Junior Asset Manager F/M - Düsseldorf (H/F)",
@@ -7977,146 +7851,6 @@
     "idNomenclatureSecteur": null,
     "externalJobId": "",
     "contactURL": "https://recrutement.natixis.com/job/v-i-e-12-mois-controle-interne-et-compliance-f-h-luxembourg",
-    "dateCandidature": null
-  },
-  {
-    "id": 247601,
-    "organizationName": "NATIXIS INVESTMENT MANAGERS",
-    "missionTitle": "V.I.E. - 18 months - Global Holding Controller F/M - Boston (H/F)",
-    "missionDuration": 18,
-    "viewCounter": 0,
-    "candidateCounter": 0,
-    "missionType": "VIE",
-    "missionTypeEn": "VIE",
-    "organizationPresentation": "",
-    "organizationUrlImage": "https://www.im.natixis.com/templates/natixis/images/logos/logo-natixis-lg@2x.png",
-    "organizationImage": null,
-    "organizationPathImage": null,
-    "pathImage": null,
-    "image": null,
-    "activitySectorN1": null,
-    "activitySectorN2": null,
-    "activitySectorN3": null,
-    "activitySectorN1Id": 0,
-    "ca": null,
-    "effectif": 0,
-    "effectifFiscal": "0",
-    "effectifInd": "86",
-    "effectifConso": "100",
-    "organizationCountryCounter": "0",
-    "organizationExpertise": null,
-    "cityAffectationId": 0,
-    "cityName": "BOSTON          -MA-",
-    "cityNameEn": "BOSTON          -MA-",
-    "activitySectorOfferId": 0,
-    "levelStudyIds": null,
-    "specialization": [
-      "318"
-    ],
-    "specializations": [
-      {
-        "specializationId": "318",
-        "specializationParentId": "19",
-        "specializationLabel": "Finance d'entreprise",
-        "specializationLabelEn": "Finance d'entreprise"
-      }
-    ],
-    "missionDescription": "You will join the Financial Management team at Natixis Investment Managers. You will assist the Senior Management Controller of the Global Holding based in Paris.\n\nOn a daily basis, your mission will include:\n\nMonitoring the operating expenses (opex) of the core functions of the Global Holding (General Management, Risk, Compliance, Human Resources, Finance, Legal, Internal Audit, Communication, etc.);\nParticipating in the closing process (reconciliation of intra- and inter-company accounts, recording of manual management entries, accounting-management reconciliation), in partnership with the accounting teams in Paris and Boston;\nProducing complete P&L reports (Net Banking Income, payroll, operating expenses) for various reports and analyses intended for the BPCE group, along with monitoring financial KPIs;\nProducing monthly, quarterly, and annual operational reports for department heads, with a follow-up on variances compared to the previous year, budget, and revised figures;\nParticipating in the budgeting process (1 Budget and 3 Revisions per year).\nIn addition to this non-exhaustive list, you will be involved in the continuous improvement of processes and the production of ad hoc analyses. You will also be expected to participate in Finance projects (implementation of management support tools, digitalization of the function, etc.).",
-    "creationDate": "2026-10-28T09:19:43Z",
-    "missionStartDate": "2027-02-01T00:00:00",
-    "missionEndDate": "2028-08-01T00:00:00",
-    "startBroadcastDate": "2026-10-29T00:00:00",
-    "durationBroadcast": 30,
-    "endBroadcastDate": "2026-11-28T00:00:00",
-    "organizationId": 0,
-    "missionProfile": "With a background from a business school or university, holding a Master’s degree in Finance or Management Control, with at least 1 year of professional experience in management control positions.\r\n\r\nYou are familiar with general accounting and analytical accounting.\r\n\r\nYour English is operational, and you have a good knowledge of the Office suite.\r\n\r\nKnowledge of SAP 4HANA, SAP FC, and Power BI is an advantage.\r\n\r\nIn addition to excellent interpersonal skills and very good listening abilities:\r\n- You possess real analytical, synthesis, and writing skills;\r\n- You are rigorous about the quality of your work;\r\n- You know how to demonstrate discretion and ethics when handling confidential information.",
-    "countryId": "US",
-    "countryName": "ETATS-UNIS",
-    "countryNameEn": "UNITED STATES",
-    "reference": "VIE247601",
-    "contactFirstName": "",
-    "contactLastName": "",
-    "contactCivility": "",
-    "contactName": "Madame NA NA",
-    "indemnite": 4108.83,
-    "teleworkingAvailable": false,
-    "socialReach": false,
-    "idMotifDesactivationOffre": 0,
-    "contactEmail": "",
-    "cityAffectation": "",
-    "idNomenclatureSecteur": null,
-    "externalJobId": "",
-    "contactURL": "https://recrutement.natixis.com/job/v-i-e-18-months-global-holding-controller-f-m-boston",
-    "dateCandidature": null
-  },
-  {
-    "id": 247598,
-    "organizationName": "NATIXIS",
-    "missionTitle": "V.I.E. 12 months - Credit Analyst F/M - Milan (H/F)",
-    "missionDuration": 12,
-    "viewCounter": 0,
-    "candidateCounter": 0,
-    "missionType": "VIE",
-    "missionTypeEn": "VIE",
-    "organizationPresentation": "",
-    "organizationUrlImage": "",
-    "organizationImage": null,
-    "organizationPathImage": null,
-    "pathImage": null,
-    "image": null,
-    "activitySectorN1": null,
-    "activitySectorN2": null,
-    "activitySectorN3": null,
-    "activitySectorN1Id": 0,
-    "ca": null,
-    "effectif": 0,
-    "effectifFiscal": "4127",
-    "effectifInd": "20",
-    "effectifConso": "20",
-    "organizationCountryCounter": "0",
-    "organizationExpertise": null,
-    "cityAffectationId": 0,
-    "cityName": "MILAN",
-    "cityNameEn": "MILAN",
-    "activitySectorOfferId": 0,
-    "levelStudyIds": null,
-    "specialization": [
-      "199"
-    ],
-    "specializations": [
-      {
-        "specializationId": "199",
-        "specializationParentId": "19",
-        "specializationLabel": "Analyste crédit",
-        "specializationLabelEn": "Credit management"
-      }
-    ],
-    "missionDescription": "For this position, you will be providing support to the Head of Italy Portfolio and more specifically: \r\nAssessing the credit risk of potential and existing Italian Corporate clients through a qualitative and quantitative analysis of all financial data (annual reports, financial statements, business plans, credit/equity researches, etc..) oriented to draft credit applications and propose/revise internal ratings;\r\nProviding an independent and written credit analysis to support credit process and Origination teams;\r\nLine by line management of the whole corporate portfolio, both for cash financings and other bank’s products by carrying annual reviews, covenants management, waivers or amendments, watchlists (in due time); \r\nAssisting in Portfolio Opinions on new proposed cash financings into ESG trajectory, with strong focus on the portfolio greenification strategy of the bank, scarce resources management into Basel 4 and portfolio metrics’ assessment; \r\nCredit monitoring with a risk anticipation/optimization approach via a proactive portfolio management (distribution via secondary sales and other alternatives solutions of credit recycling); \r\nPeriodic reporting on Global Italian Portfolio with a centralized insight on all the assets split by Business Lines, with complete analysis on key indicators on a current and forward-looking basis; \r\nSupport French Real Estate Portfolio team - based in Paris - on Italian Real Estate files.",
-    "creationDate": "2026-10-28T09:10:17Z",
-    "missionStartDate": "2027-01-01T00:00:00",
-    "missionEndDate": "2028-01-01T00:00:00",
-    "startBroadcastDate": "2026-10-29T00:00:00",
-    "durationBroadcast": 30,
-    "endBroadcastDate": "2026-11-28T00:00:00",
-    "organizationId": 0,
-    "missionProfile": "Bachelor’s degree/Master of Science degree in relevant field (Finance, Economics, etc..).\nProficiency in IT applications (MS Office, Bloomberg, Thomson Reuters, FactSet, etc..).\nFluency in English and a good knowledge of Italian, both written and spoken.\nStrong interpersonal and communication skills.\nProactive attitude and natural inclination towards a cross-border/cross-functional team-based in a\ncollaborative environment.",
-    "countryId": "IT",
-    "countryName": "ITALIE",
-    "countryNameEn": "ITALY",
-    "reference": "VIE247598",
-    "contactFirstName": "",
-    "contactLastName": "",
-    "contactCivility": "",
-    "contactName": "Madame NA NA",
-    "indemnite": 3003.87,
-    "teleworkingAvailable": false,
-    "socialReach": false,
-    "idMotifDesactivationOffre": 0,
-    "contactEmail": "",
-    "cityAffectation": "",
-    "idNomenclatureSecteur": null,
-    "externalJobId": "",
-    "contactURL": "https://recrutement.natixis.com/job/v-i-e-12-months-credit-analyst-f-m-milan",
     "dateCandidature": null
   },
   {

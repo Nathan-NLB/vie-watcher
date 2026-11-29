@@ -8,7 +8,7 @@ chaque nouvelle offre détectée.
 
 **[Voir la page de consultation (plus agréable à lire)](https://nathan-nlb.github.io/vie-watcher/)**
 
-Dernière vérification : **29/11/2026 04:01:09**, 97 offre(s) actuellement en ligne.
+Dernière vérification : **29/11/2026 04:15:42**, 94 offre(s) actuellement en ligne.
 
 Clique sur une offre ci-dessous pour dérouler la fiche de poste complète.
 
@@ -5432,68 +5432,6 @@ Que proposons-nous ?
 </details>
 
 <details>
-<summary><strong>AUDIT/ contrôle de gestion /  Financements et modèles économiques (H/F)</strong> · 9S58 · ABIDJAN, COTE D'IVOIRE · 2 541,92 €/mois</summary>
-
-- **Entreprise :** 9S58
-- **Lieu :** ABIDJAN, COTE D'IVOIRE
-- **Indemnité :** 2 541,92 €/mois
-- **Durée de la mission :** 12 mois (Du 1 févr. 2027 au 1 févr. 2028)
-- **Publiée le :** 29/10/2026
-- **Compatibilité avec ton profil :** 90 % — Le profil de Nathan correspond parfaitement aux attentes de l'offre grâce à sa formation en contrôle de gestion, ses compétences en outils financiers et son expérience significative en optimisation budgétaire et reporting. Seul un léger décalage géographique est à noter, le candidat ciblant initialement l'Espagne, bien qu'il soit ouvert à l'international.
-- **Lien vers l'offre :** [https://mon-vie-via.businessfrance.fr/offres/247688](https://mon-vie-via.businessfrance.fr/offres/247688)
-
-**Description du poste**
-
-Contexte de la mission : 
-Winwin Afrique est une entreprise qui fait  du sport et de la culture des leviers pour le développement économique et social en Afrique.  
-En Côte d’Ivoire, nous opérons pour le compte du gouvernement, dans le cadre d’un contrat de coopération franco-ivoirien, un projet développement d’infrastructures socio sportives qui se présente autour de 3 grands axes :
-- Un programme de construction qui vise à bâtir des complexes sportifs multifonctionnels sur 91 communes réparties sur tout le pays.
-- Un programme de développement autour des thématiques de la santé, de l’innovation sociale et du développement durable où les acteurs locaux, associations et ONG sont appelés à animer les espaces qui leur sont réservés
-- Un système d’exploitation autonome qui développe des activités génératrices de revenus. 
-
-Le premier centre a été inauguré en 2019, à Abidjan sur la commune de Koumassi, par le Président Macron et le vice-président Duncan avec de nombreuses autorités françaises et ivoiriennes. Trois autres complexes ont été inaugurés en 2024. Les AGORAS sont exploitées par notre filiale ivoirienne, Ivoire AGORA. 
-
-4 autres complexes sortiront de terre entre décembre 2026 et avril 2027. L’entreprise doublera de taille durant cette période passant de 80 à plus de 120 collaborateurs. Pour poursuivre la montée en puissance du programme et structurer l’organisation et le fonctionnement commun de ces AGORAS, WWA recherche un.e auditeur chargé du contrôle de gestion, des modèles économiques et du suivi des financements.
-
-
-
-
-Missions principales
-
-
-Audit et de contrôle et de gestion :
-
-- Analyser les processus administratifs et financiers existants.
-- Optimiser les procédures et outils existants  (doublement des sites en exploitation / développement sur toute la Côte d’Ivoire)  
-- Contrôle budgétaire 
-- Suivi des indicateurs de performance sur chacun des sites (de 4 à 8 en 2026, puis 11 en 2027).
-- Mise en place et formation des équipes d’audit et de contrôle de gestion 
-
-
-Développement du modèle économique 
-- Stratégie de développement des revenus et ressources des AGORAS 
-- Suivi et développement des investissements et des partenariats 
-
-Reporting et suivi des financements :
-- Consolidation des données administratives et financières pour alimenter les rapports destinés au Trésor/ Bercy et aux partenaires.
-- Ouverture à  des modèles de financement complémentaires pour la construction d’une nouvelle tranche de 10 AGORAS
-
-**Profil recherché**
-
-Formation : Bac+5 en gestion, audit, finance, administration des entreprises ou équivalent.
-Expérience : Une première expérience en gestion administrative ou financière
-Compétences techniques :
-Excellente maîtrise d’Excel et des outils de gestion.
-Connaissances en comptabilité, suivi budgétaire et contrôle de gestion.
-Qualités personnelles :
-Rigueur, organisation et esprit d’analyse
-Capacité à travailler avec une équipe multiculturelle 
-Sens de l’initiative et adaptabilité
-Langues : Français courant
-
-</details>
-
-<details>
 <summary><strong>V.I.E. - 12 months - Junior Asset Manager F/M - Düsseldorf (H/F)</strong> · AEW · DUSSELDORF, ALLEMAGNE · 3 027,63 €/mois</summary>
 
 - **Entreprise :** AEW
@@ -5600,80 +5538,6 @@ Vous avez un intérêt pour l’immobilier
 And last but not least, you are perfectly fluent in English.
 Vous serez contacté par l’un de nos recruteurs avant de rencontrer nos experts métier.
 Un moment d’échange idéal pour mettre en avant votre personnalité ainsi que votre projet.
-
-</details>
-
-<details>
-<summary><strong>V.I.E. - 18 months - Global Holding Controller F/M - Boston (H/F)</strong> · NATIXIS INVESTMENT MANAGERS · BOSTON          -MA-, ETATS-UNIS · 4 108,83 €/mois</summary>
-
-- **Entreprise :** NATIXIS INVESTMENT MANAGERS
-- **Lieu :** BOSTON          -MA-, ETATS-UNIS
-- **Indemnité :** 4 108,83 €/mois
-- **Durée de la mission :** 18 mois (Du 1 févr. 2027 au 1 août 2028)
-- **Publiée le :** 29/10/2026
-- **Compatibilité avec ton profil :** 90 % — Le profil de Nathan correspond parfaitement aux exigences du poste grâce à son Master en contrôle de gestion, ses deux années d'expérience significative en finance d'entreprise et son excellent niveau d'anglais. Le seul léger écart réside dans la destination (Boston au lieu de l'Espagne souhaitée), mais cela reste en adéquation totale avec son objectif international.
-- **Lien vers l'offre :** [https://mon-vie-via.businessfrance.fr/offres/247601](https://mon-vie-via.businessfrance.fr/offres/247601)
-
-**Description du poste**
-
-You will join the Financial Management team at Natixis Investment Managers. You will assist the Senior Management Controller of the Global Holding based in Paris.
-
-On a daily basis, your mission will include:
-
-Monitoring the operating expenses (opex) of the core functions of the Global Holding (General Management, Risk, Compliance, Human Resources, Finance, Legal, Internal Audit, Communication, etc.);
-Participating in the closing process (reconciliation of intra- and inter-company accounts, recording of manual management entries, accounting-management reconciliation), in partnership with the accounting teams in Paris and Boston;
-Producing complete P&L reports (Net Banking Income, payroll, operating expenses) for various reports and analyses intended for the BPCE group, along with monitoring financial KPIs;
-Producing monthly, quarterly, and annual operational reports for department heads, with a follow-up on variances compared to the previous year, budget, and revised figures;
-Participating in the budgeting process (1 Budget and 3 Revisions per year).
-In addition to this non-exhaustive list, you will be involved in the continuous improvement of processes and the production of ad hoc analyses. You will also be expected to participate in Finance projects (implementation of management support tools, digitalization of the function, etc.).
-
-**Profil recherché**
-
-With a background from a business school or university, holding a Master’s degree in Finance or Management Control, with at least 1 year of professional experience in management control positions.
-
-You are familiar with general accounting and analytical accounting.
-
-Your English is operational, and you have a good knowledge of the Office suite.
-
-Knowledge of SAP 4HANA, SAP FC, and Power BI is an advantage.
-
-In addition to excellent interpersonal skills and very good listening abilities:
-- You possess real analytical, synthesis, and writing skills;
-- You are rigorous about the quality of your work;
-- You know how to demonstrate discretion and ethics when handling confidential information.
-
-</details>
-
-<details>
-<summary><strong>V.I.E. 12 months - Credit Analyst F/M - Milan (H/F)</strong> · NATIXIS · MILAN, ITALIE · 3 003,87 €/mois</summary>
-
-- **Entreprise :** NATIXIS
-- **Lieu :** MILAN, ITALIE
-- **Indemnité :** 3 003,87 €/mois
-- **Durée de la mission :** 12 mois (Du 1 janv. 2027 au 1 janv. 2028)
-- **Publiée le :** 29/10/2026
-- **Compatibilité avec ton profil :** 65 % — Le profil de Nathan présente de solides compétences en analyse financière et reporting, ce qui correspond aux attentes techniques du poste. Cependant, l'offre s'oriente vers l'analyse de risque crédit en banque d'investissement et exige la maîtrise de l'italien, langue que le candidat ne maîtrise pas encore.
-- **Lien vers l'offre :** [https://mon-vie-via.businessfrance.fr/offres/247598](https://mon-vie-via.businessfrance.fr/offres/247598)
-
-**Description du poste**
-
-For this position, you will be providing support to the Head of Italy Portfolio and more specifically: 
-Assessing the credit risk of potential and existing Italian Corporate clients through a qualitative and quantitative analysis of all financial data (annual reports, financial statements, business plans, credit/equity researches, etc..) oriented to draft credit applications and propose/revise internal ratings;
-Providing an independent and written credit analysis to support credit process and Origination teams;
-Line by line management of the whole corporate portfolio, both for cash financings and other bank’s products by carrying annual reviews, covenants management, waivers or amendments, watchlists (in due time); 
-Assisting in Portfolio Opinions on new proposed cash financings into ESG trajectory, with strong focus on the portfolio greenification strategy of the bank, scarce resources management into Basel 4 and portfolio metrics’ assessment; 
-Credit monitoring with a risk anticipation/optimization approach via a proactive portfolio management (distribution via secondary sales and other alternatives solutions of credit recycling); 
-Periodic reporting on Global Italian Portfolio with a centralized insight on all the assets split by Business Lines, with complete analysis on key indicators on a current and forward-looking basis; 
-Support French Real Estate Portfolio team - based in Paris - on Italian Real Estate files.
-
-**Profil recherché**
-
-Bachelor’s degree/Master of Science degree in relevant field (Finance, Economics, etc..).
-Proficiency in IT applications (MS Office, Bloomberg, Thomson Reuters, FactSet, etc..).
-Fluency in English and a good knowledge of Italian, both written and spoken.
-Strong interpersonal and communication skills.
-Proactive attitude and natural inclination towards a cross-border/cross-functional team-based in a
-collaborative environment.
 
 </details>
 
