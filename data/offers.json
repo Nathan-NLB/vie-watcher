@@ -696,65 +696,9 @@
     "activitySectorOfferId": 0,
     "levelStudyIds": null,
     "specialization": [
-      "5",
-      "8",
-      "9",
-      "200",
-      "259",
-      "318",
-      "320",
-      "324"
+      "[\"5\",\"8\",\"9\",\"200\",\"259\",\"318\",\"320\",\"324\"]"
     ],
-    "specializations": [
-      {
-        "specializationId": "5",
-        "specializationParentId": "19",
-        "specializationLabel": "Audit",
-        "specializationLabelEn": "Auditing"
-      },
-      {
-        "specializationId": "8",
-        "specializationParentId": "19",
-        "specializationLabel": "Comptabilité - Gestion",
-        "specializationLabelEn": "Accounting - Management"
-      },
-      {
-        "specializationId": "9",
-        "specializationParentId": "19",
-        "specializationLabel": "Contrôle de Gestion",
-        "specializationLabelEn": "Management Auditing"
-      },
-      {
-        "specializationId": "200",
-        "specializationParentId": "19",
-        "specializationLabel": "Direction financière (DAF, RAF)",
-        "specializationLabelEn": "Finance department"
-      },
-      {
-        "specializationId": "259",
-        "specializationParentId": "19",
-        "specializationLabel": "Finance",
-        "specializationLabelEn": "Finance"
-      },
-      {
-        "specializationId": "318",
-        "specializationParentId": "19",
-        "specializationLabel": "Finance d'entreprise",
-        "specializationLabelEn": "Finance d'entreprise"
-      },
-      {
-        "specializationId": "320",
-        "specializationParentId": "19",
-        "specializationLabel": "Analyse financière",
-        "specializationLabelEn": "Analyse financière"
-      },
-      {
-        "specializationId": "324",
-        "specializationParentId": "19",
-        "specializationLabel": "Banque et Ingénierie Financière",
-        "specializationLabelEn": "Banque et Ingénierie Financière"
-      }
-    ],
+    "specializations": null,
     "missionDescription": "I – Description du groupe Amethis\r\nLe groupe Amethis est un gestionnaire de fonds d’investissement dédié au continent africain & la région MENA. Amethis investit en capital-développement dans des entreprises en forte croissance dans une diversité de secteurs. Amethis a investi dans des sociétés présentes dans plus de 20 pays et a renforcé sa présence locale à travers l’ouverture de bureaux dans 7 pays différents.\r\n\r\nII – Contexte AIFM (Aspect règlementaire)\r\nAmethis Investment Fund Manager S.A. est un gestionnaire de fonds d’investissement alternatifs (GFIA). Créée en 2017, elle est réglementée par la Commission de Surveillance du Secteur Financier (CSSF) au Luxembourg.\r\n\r\nIII – Rôle / Mission\r\nLe poste sera rattaché au Finance & Risk Manager, avec une exposition régulière au comité exécutif de l’AIFM, aux équipes d’investissement, aux investisseurs, aux auditeurs et aux prestataires des fonds.\r\nMissions principales :\r\nRisk Management\r\nInvestment process : rédaction des notes de risque pour chaque opération présentée en comité d’investissement, puis suivi du risque de chaque participation jusqu’à la sortie.\r\nConformité et limites : contrôle ex ante et ex post de la conformité des opérations aux documents des fonds (PPM, LPA) et aux limites de risque (concentration pays, secteur et émetteur, devise, levier, liquidité).\r\nRisk Report : élaboration du Risk Report semestriel couvrant l’ensemble des fonds, et des supports risk présentés au comité exécutif et au Conseil d’administration de l’AIFM.\r\nRéglementaire : contribution aux reportings réglementaires.\r\n\r\nFund administration\r\n\r\nOpérations des fonds : préparation des appels de fonds et des distributions (calculs par investisseur, notices, suivi des encaissements).\r\nNAV et performance : revue des NAV trimestrielles produites par l’administrateur et suivi des indicateurs de performance (TVPI, DPI, TRI).\r\nReporting investisseurs : préparation du reporting trimestriel aux investisseurs et réponses à leurs demandes ponctuelles.\r\nTrésorerie : suivi de la trésorerie des fonds et des prévisions de cash.\r\nPrestataires : coordination avec l’administrateur, le dépositaire, les banques et les auditeurs ; participation à l’audit annuel des fonds.\r\nAide au développements d’outils internes de pilotage de la performance financière / digitalisation / cost monitoring.\r\n\r\nCorporate scope\r\nArrêtés trimestriels : appui à l’arrêté des entités du groupe (AIFM, GP, holdings et bureaux de Paris, Luxembourg, Casablanca, Nairobi, Abidjan, Le Caire et Le Cap).\r\nPilotage : suivi du cash, des budgets et des atterrissages, avec analyse des écarts.\r\nIntragroupe : suivi des refacturations intragroupe et appui aux audits des sociétés du groupe.",
     "creationDate": "2026-10-07T14:09:31Z",
     "missionStartDate": "2027-03-01T00:00:00",
@@ -1753,107 +1697,9 @@
     "activitySectorOfferId": 0,
     "levelStudyIds": null,
     "specialization": [
-      "21",
-      "70",
-      "90",
-      "109",
-      "137",
-      "147",
-      "195",
-      "205",
-      "238",
-      "264",
-      "318",
-      "319",
-      "344",
-      "312"
+      "[\"21\",\"70\",\"90\",\"109\",\"137\",\"147\",\"195\",\"205\",\"238\",\"264\",\"318\",\"319\",\"344\",\"312\"]"
     ],
-    "specializations": [
-      {
-        "specializationId": "21",
-        "specializationParentId": "193",
-        "specializationLabel": "Management",
-        "specializationLabelEn": "Management"
-      },
-      {
-        "specializationId": "70",
-        "specializationParentId": "196",
-        "specializationLabel": "Génie Civil – Travaux publics",
-        "specializationLabelEn": "Civil Engineering - Public Works"
-      },
-      {
-        "specializationId": "90",
-        "specializationParentId": "89",
-        "specializationLabel": "Immobilier",
-        "specializationLabelEn": "Real Estate"
-      },
-      {
-        "specializationId": "109",
-        "specializationParentId": "193",
-        "specializationLabel": "Gestion de Projets",
-        "specializationLabelEn": "Project Management"
-      },
-      {
-        "specializationId": "137",
-        "specializationParentId": "255",
-        "specializationLabel": "Industrie du Bois",
-        "specializationLabelEn": "Wood Industry"
-      },
-      {
-        "specializationId": "147",
-        "specializationParentId": "89",
-        "specializationLabel": "Services aux entreprises",
-        "specializationLabelEn": "Business Services"
-      },
-      {
-        "specializationId": "195",
-        "specializationParentId": "193",
-        "specializationLabel": "Developpement commercial, prospection",
-        "specializationLabelEn": "Business Development"
-      },
-      {
-        "specializationId": "205",
-        "specializationParentId": "19",
-        "specializationLabel": "Contrôle de gestion industriel",
-        "specializationLabelEn": "Industrial controlling"
-      },
-      {
-        "specializationId": "238",
-        "specializationParentId": "100",
-        "specializationLabel": "Recrutement",
-        "specializationLabelEn": "Recruitement"
-      },
-      {
-        "specializationId": "264",
-        "specializationParentId": "58",
-        "specializationLabel": "Gestion de projets industriels",
-        "specializationLabelEn": "Industrial project management"
-      },
-      {
-        "specializationId": "318",
-        "specializationParentId": "19",
-        "specializationLabel": "Finance d'entreprise",
-        "specializationLabelEn": "Finance d'entreprise"
-      },
-      {
-        "specializationId": "319",
-        "specializationParentId": "19",
-        "specializationLabel": "Gestion du patrimoine",
-        "specializationLabelEn": "Gestion du patrimoine"
-      },
-      {
-        "specializationId": "344",
-        "specializationParentId": "214",
-        "specializationLabel": "Gestion du patrimoine - Immobilier",
-        "specializationLabelEn": "Gestion du patrimoine - Immobilier"
-      },
-      {
-        "specializationId": "312",
-        "specializationParentId": "193",
-        "specializationLabel": "Service / relation client",
-        "specializationLabelEn": "Service / relation client"
-      }
-    ],
+    "specializations": null,
     "missionDescription": "Sommaire du poste\n\nNous sommes à la recherche d'une personne polyvalente, dynamique et autonome pour occuper un poste combinant des responsabilités techniques, administratives, commerciales et de gestion.\n\nLa personne recherchée devra être à l'aise avec une grande variété de tâches et être capable de passer d'un dossier à un autre selon les priorités et les besoins de l'entreprise et de son responsable. Elle jouera un rôle important dans le bon fonctionnement des opérations quotidiennes, la gestion des immeubles et des locataires, ainsi que dans le développement des activités commerciales.\n\nCe poste s'adresse à une personne débrouillarde, organisée, proactive et qui aime relever différents défis au quotidien.\n\n\nFonctions principales :\n1. Gestion technique et entretien des bâtiments\n•\tEffectuer des réparations mineures et des travaux d'entretien général dans les bâtiments.\n•\tAssurer le suivi des demandes de réparation et d'entretien.\n•\tEffectuer des inspections visuelles des immeubles et identifier les interventions nécessaires.\n•\tCoordonner, au besoin, les interventions de fournisseurs, d'entrepreneurs et de sous-traitants.\n•\tVeiller au bon état général des installations et des espaces communs.\n2. Gestion immobilière et relations avec les locataires\n•\tAssurer les communications avec les locataires et répondre à leurs demandes.\n•\tEffectuer le suivi des plaintes, requêtes et situations particulières.\n•\tCoordonner les interventions nécessaires auprès des locataires.\n•\tParticiper au suivi des baux, des renouvellements et des dossiers locatifs.\n•\tMaintenir de bonnes relations avec les locataires et assurer un service professionnel.\n3. Développement commercial et prospection\n•\tEffectuer des activités de prospection auprès de clients et partenaires potentiels.\n•\tIdentifier de nouvelles occasions d'affaires.\n•\tCommuniquer avec des clients potentiels et assurer les suivis nécessaires.\n•\tParticiper au développement et à la croissance des activités de l'entreprise.\n•\tEntretenir et développer un réseau de contacts professionnels.\n4. Gestion administrative et suivi de dossiers\n•\tEffectuer diverses tâches administratives et assurer le suivi de différents dossiers.\n•\tPréparer, classer et mettre à jour des documents et des dossiers.\n•\tEffectuer des suivis auprès de fournisseurs, clients, partenaires et autres intervenants.\n•\tParticiper à la préparation de rapports, de soumissions et de documents administratifs.\n•\tAssurer le respect des échéanciers et le suivi des demandes en cours.\n5. Soutien général aux opérations\n•\tParticiper à différentes tâches opérationnelles selon les besoins de l'entreprise.\n•\tPrendre en charge des mandats ponctuels et des projets spéciaux.\n•\tTrouver des solutions pratiques aux problèmes rencontrés au quotidien.\n•\tCollaborer avec les différents intervenants afin d'assurer le bon déroulement des activités.\n•\tFaire preuve de flexibilité et contribuer à toute autre tâche connexe nécessaire au bon fonctionnement de l'entreprise.\n•\tÊtre ouvert à travailler sur des horaires en soirée ou le weekend si nécessaire.",
     "creationDate": "2026-11-23T13:57:58Z",
     "missionStartDate": "2027-03-01T00:00:00",
@@ -1977,16 +1823,9 @@
     "activitySectorOfferId": 0,
     "levelStudyIds": null,
     "specialization": [
-      "259"
+      "[\"259\"]"
     ],
-    "specializations": [
-      {
-        "specializationId": "259",
-        "specializationParentId": "19",
-        "specializationLabel": "Finance",
-        "specializationLabelEn": "Finance"
-      }
-    ],
+    "specializations": null,
     "missionDescription": "Dans le cadre de sa stratégie de croissance en Amérique du Nord, la Business Unit Accessories de Nexans lance un projet stratégique aux États-Unis, basé à Cincinnati (Ohio). Pour accompagner ce développement, nous recherchons un(e) V.I.E Finance qui travaillera en étroite collaboration avec l’équipe locale américaine et l’organisation finance de la BU Accessories. Sous la supervision du Finance Director de la BU Accessories et en rapport avec le US Program Manager, le/la volontaire contribuera au contrôle de gestion, au pilotage de la performance et au suivi du projet, afin de garantir un suivi financier solide de l’activité américaine et de soutenir le déploiement des processus, outils et standards Nexans.\n\nContrôle financier et reporting du projet : le/la volontaire participera au suivi financier du projet US Accessories (compte de résultat, bilan, flux de trésorerie, suivi des capex et OPEX). Il/elle préparera le reporting mensuel et les tableaux de bord en veillant à la fiabilité, la cohérence et le respect des délais. Il/elle contribuera aux cycles budgétaires (budget annuel, révisions, plan long terme) pour le périmètre US, analysera les écarts par rapport au budget et au forecast, et formulera commentaires et recommandations à destination du management.\n\nAnalyse de la performance : le/la volontaire appuiera les analyses de ventes, de marges et de coûts de l’activité Accessories aux États-Unis, ainsi que les analyses de prix et de rentabilité par produit, client et segment. Il/elle aidera à identifier des leviers d’amélioration (optimisation des coûts, gains d’efficacité, amélioration des marges) et réalisera des analyses ad hoc d’aide à la décision (cas d’investissement, analyses de scénarios, make or buy).\n\nSuivi des investissements : le/la volontaire assistera la préparation des business cases pour les investissements clés du projet (industriels, commerciaux, digitaux), assurera le suivi du capex en comparant les réalisés aux budgets approuvés et en suivant les calendriers, et contribuera aux revues post-investissement et aux indicateurs de performance (ROI, payback, VAN le cas échéant).\n\nProcessus, outils et conformité : le/la volontaire participera au déploiement et à l’harmonisation des processus finance Nexans au sein du projet US (routines de clôture, standards de reporting, contrôle interne), soutiendra l’adoption des outils du Groupe (ERP, BI, outils de planification) et contribuera au respect des politiques Groupe, du cadre de contrôle interne et des réglementations locales, en lien avec les équipes corporate et locales.\n\nCollaboration transverse : il/elle travaillera au quotidien avec les équipes opérations, gestion de projet, ventes et ingénierie de Cincinnati pour comprendre les moteurs de l’activité et en mesurer l’impact financier, échangera avec les équipes finance de la BU Accessories en Europe pour s’aligner sur les standards et bonnes pratiques du Groupe, et préparera et participera aux présentations de management, revues et comités de pilotage du projet US.\n\nCette mission offre une position stratégique au cœur du développement de Nexans Accessories aux États-Unis, une expérience concrète de finance et de contrôle de projet dans un contexte industriel et international, une exposition à la direction et aux processus de décision, et l’opportunité de développer ses compétences techniques et comportementales au sein d’un acteur mondial des solutions de câbles et de connectivité.",
     "creationDate": "2026-11-20T18:54:52Z",
     "missionStartDate": "2027-04-01T00:00:00",
@@ -2978,16 +2817,9 @@
     "activitySectorOfferId": 0,
     "levelStudyIds": null,
     "specialization": [
-      "259"
+      "[\"259\"]"
     ],
-    "specializations": [
-      {
-        "specializationId": "259",
-        "specializationParentId": "19",
-        "specializationLabel": "Finance",
-        "specializationLabelEn": "Finance"
-      }
-    ],
+    "specializations": null,
     "missionDescription": "Envie de lancer votre carrière dans un environnement international et stimulant ?\nRejoignez SII en VIE et vivez une expérience humaine et technologique unique !\n\nYOU MISSIONS :\nRattaché(e) à la Responsable du Contrôle financier International, le/la Contrôleur Financier International contribue à la fiabilité du reporting financier des filiales internationales et au déploiement des projets de transformation de la fonction Finance. \nIl/elle intervient principalement sur les activités de contrôle, d'analyse, de reporting et de maintien de la qualité des données financières. \n\n Votre rôle sera organisé en deux volets principaux :\n1.\tCONTRÔLE DE GESTION ET REPORTING INTERNATIONAL\nRevue des reportings mensuels \n•\tParticiper au processus de remontée des reporting mensuels \n•\tContrôler la cohérence et l'exhaustivité des informations transmises par les filiales. \n•\tRéaliser des contrôles de cohérence entre les différents outils financiers. \n•\tIdentifier les anomalies et assurer leur résolution avec les équipes locales. \nSuivi des indicateurs de performance \n•\tContrôler l'évolution des principaux KPIs  \n•\tAnalyser les ecarts, trouver les causes racines, presenter aux equipes dans le cadre des chantiers d'amelioration continue \n\n2.\tSUPPORT AU DEPLOIEMENT DE L’ERP GROUPE A TRAVERS LES FILIALES \nAccompagnement des projets de migration \n•\tParticiper aux phases de préparation des déploiements IFS comptabilité en lien avec l’équipe IT. \n•\tRéaliser les contrôles liés aux migrations de données. \n•\tContribuer aux campagnes de tests utilisateurs. \n•\tSuivre les incidents et anomalies fonctionnelles. \nSupport utilisateurs \n•\tAssister les équipes Finance dans l'utilisation des nouveaux processus. \n•\tParticiper à la rédaction de procédures et guides utilisateurs. \n•\tContribuer aux actions de formation. \nContrôle des données de référence \n•\tVérifier la qualité des données clients, fournisseurs, projets et collaborateurs. \n•\tParticiper aux opérations de fiabilisation des bases de données.",
     "creationDate": "2026-09-25T13:26:57Z",
     "missionStartDate": "2027-02-01T00:00:00",
@@ -4168,16 +4000,9 @@
     "activitySectorOfferId": 0,
     "levelStudyIds": null,
     "specialization": [
-      "259"
+      "[\"259\"]"
     ],
-    "specializations": [
-      {
-        "specializationId": "259",
-        "specializationParentId": "19",
-        "specializationLabel": "Finance",
-        "specializationLabelEn": "Finance"
-      }
-    ],
+    "specializations": null,
     "missionDescription": "Nexans is a global electrification player, with around 10,000 employees in 39 countries and €7.1 billion in standard sales in 2024. The Group has committed to a Net-Zero 2050 trajectory and is organized around four business areas. As part of its strategy to accelerate electrification through technology solutions, Nexans requires timely, reliable financial and operational analysis to deliver profitable growth. The FP&A function plays a central role in this: providing insight, supporting strategic decisions, strengthening financial discipline and driving operational excellence.\n\nWithin the Nexans Australia Finance team, based in Melbourne, the V.I.E will contribute to financial planning, forecasting, performance analysis, management reporting and process improvement in a complex industrial and manufacturing environment. The role works closely with the Finance Director Oceania and FP&A leadership, and partners with Sales, Supply Chain and Operations to connect financial performance with the underlying commercial and operational drivers. It supports the business in understanding what is driving performance, where risks and opportunities are emerging and what actions may be required, with exposure to the wider Oceania, APAC and Group finance network.\n\nMissions include supporting the monthly closing, forecasting, annual budget and strategic planning cycles; building an integrated view of P&L, cash flow, working capital and fixed costs, and explaining variances versus budget, forecast and prior year; performing root-cause analysis of performance drivers (volume, price, mix, productivity, inventory, sourcing, headcount, spend); preparing Business Review packs, financial bridges, management commentary and PowerPoint presentations for the Finance Director and leadership team; maintaining reconciliations and data consistency across SAP, HFM or other consolidation tools, Excel models, Power BI dashboards and local reporting sources; supporting scenario and sensitivity analysis, constructively challenging assumptions and highlighting risks, opportunities and recommended actions; developing and automating recurring dashboards and reports in Excel and Power BI; contributing to balance-sheet reviews, internal controls and audit support; delivering ad hoc analysis, business cases and tracking of productivity and cost-out initiatives; collaborating with APAC and Group finance teams on reporting requirements, deadlines, templates and process or system improvements, including SAP-related initiatives; and documenting models, definitions and procedures to build scalable processes and reduce key-person dependency.\n\nThis 12- to 24-month assignment in Melbourne offers direct exposure to the Finance Director Oceania, FP&A leadership and senior stakeholders across Australia and the region, with hands-on responsibility across closing, forecasting, budgeting, performance analysis, business partnering and management reporting. It allows the volunteer to deepen expertise in SAP-enabled finance processes, Power BI, automation, financial modelling and operational performance management, within a multicultural and matrixed organization spanning Australia, New Zealand, APAC and the Group.",
     "creationDate": "2026-11-12T17:37:20Z",
     "missionStartDate": "2027-02-01T00:00:00",
@@ -5120,16 +4945,9 @@
     "activitySectorOfferId": 0,
     "levelStudyIds": null,
     "specialization": [
-      "259"
+      "[\"259\"]"
     ],
-    "specializations": [
-      {
-        "specializationId": "259",
-        "specializationParentId": "19",
-        "specializationLabel": "Finance",
-        "specializationLabelEn": "Finance"
-      }
-    ],
+    "specializations": null,
     "missionDescription": "Envie de lancer votre carrière dans un environnement international et stimulant ? \nRejoignez SII et vivez une expérience humaine et technologique unique !\n\n🚀 LE CONTEXTE\nAu sein de l’équipe Finance de SII Allemagne, basée à Augsburg, vous contribuez à fiabiliser et sécuriser les données financières et opérationnelles de l’entité. Dans une structure en pleine croissance, où les processus sont encore en construction, vous jouez un rôle clé dans la qualité des comptes et l’amélioration des pratiques.\nLe poste sera basé à Augsburg, de préférence. Un poste basé à Munich est également possible, avec au moins un jour par semaine sur site à Augsbourg (à environ une heure de route de Munich).\n\n🎯 VOS MISSIONS\n1. Clôtures comptables\n· Participer aux clôtures mensuelles et annuelles.\n· Analyser le bilan et le compte de résultat (BS & P&L review).\n\n2. Contrôles et réconciliations\n· Réaliser les contrôles et rapprochements comptables.\n· Contrôler le chiffre d’affaires, les encours (WIP) et la production.\n· Assurer les contrôles intercompany.\n\n3. Amélioration continue\n· Identifier les axes d’amélioration des processus et contribuer à leur mise en place.\n· Participer à la formalisation des procédures.",
     "creationDate": "2026-11-12T12:36:05Z",
     "missionStartDate": "2027-02-01T00:00:00",
