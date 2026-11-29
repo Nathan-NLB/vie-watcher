@@ -4105,16 +4105,9 @@
     "activitySectorOfferId": 0,
     "levelStudyIds": null,
     "specialization": [
-      "320"
+      "[\"320\"]"
     ],
-    "specializations": [
-      {
-        "specializationId": "320",
-        "specializationParentId": "19",
-        "specializationLabel": "Analyse financière",
-        "specializationLabelEn": "Analyse financière"
-      }
-    ],
+    "specializations": null,
     "missionDescription": "A l’écoute de tous nos clients, nous créons des services financiers innovants pour construire une mobilité durable pour tous.\nRejoindre Mobilize Financial Services, c’est d’abord choisir d’intégrer un groupe international, filiale de Renault Group, une banque de financement solide, partenaire du constructeur Renault et d’autres marques du secteur automobile. Nos 4 000 collaborateurs présents dans 35 pays, agissent ensemble au service de nos clients.\nNous proposons à nos clients - particuliers comme professionnels - les financements et les services les plus adaptés pour les véhicules neufs et d'occasion.\nNotre entreprise se \"MOBILIZE\" en faveur de la diversité culturelle, l'égalité hommes-femmes et l'intégration de personnes en situation de Handicap, au travers notamment de notre Chartre. Nous favorisons un environnement de travail où les différences individuelles sont reconnues, appréciées, respectées et valorisées, de façon à mettre à profit les talents et les forces de chacun.\n\nLES MISSIONS PRINCIPALES DU VIE CONSISTERONT :\n– Suivi des opérations de refinancement\n– Suivi du TRP (taux de refinancement prévisionnels) pour la construction de la tarification\n– Supporter la mise en place des alternatives de refinancement proposées par le trésorier\n– Suivi du flux de trésorerie réel par rapport à la projection\n– Supporter le contrôle et suivie des risques financiers (contrepartie, liquidité, risque de taux, LCR, etc.)\n– Supporter la mise à jour de présentations pour les banques et investisseurs\n– Supporter la mise à jour des rapport financiers\n– Supporter la préparation du comité financier filiale\n– Supporter le développement de projets au sein de la Trésorerie\n– Supporter la mise en place des outils de suivi des risques",
     "creationDate": "2026-09-16T07:52:30Z",
     "missionStartDate": "2027-03-01T00:00:00",
