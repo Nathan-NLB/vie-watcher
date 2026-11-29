@@ -311,16 +311,9 @@
     "activitySectorOfferId": 0,
     "levelStudyIds": null,
     "specialization": [
-      "9"
+      "[\"9\"]"
     ],
-    "specializations": [
-      {
-        "specializationId": "9",
-        "specializationParentId": "19",
-        "specializationLabel": "Contrôle de Gestion",
-        "specializationLabelEn": "Management Auditing"
-      }
-    ],
+    "specializations": null,
     "missionDescription": "Ready to give your early career an international dimension ?\nAre you looking for a real professional experience abroad, an opportunity to discover the world of Industrial Finance, and the chance to quickly take on responsibilities?\nJoin Plastivaloire Group in Mexico for a V.I.E. assignment of up to 24 months at the heart of our industrial operations.\nYou will join the local Finance team and work closely with Group Finance. Your mission: contribute to the development of the site's management control activities and support the teams in managing and improving their performance.\n🎯 Your challenges\nOn a day-to-day basis, you will:\nContribute to the development and structuring of management control within the plant;\nDeploy the Group's management control tools and methods;\nEnsure the quality and reliability of financial reporting;\nAnalyze costs, margins, variances and performance indicators;\nIdentify opportunities to improve the site's profitability;\nSupport the local management team with analysis and decision-making;\nContribute to the deployment of internal controls;\nAct as a key link between Local Finance and Group Finance.\n🔎 The profile we're looking for\nYou hold a Master's degree in Finance, Management Control, Audit, or an equivalent qualification, and have gained initial experience in management control through an internship, apprenticeship, or first professional experience.\nYou have:\n🇬🇧 a good level of English;\n🇪🇸 a good level of Spanish;\n📊 excellent Excel skills;\na strong interest in numbers, analysis, and industrial environments.\nExperience with Power BI and/or SAP would be a real plus.\nBeyond technical skills, we're looking for someone who is curious, autonomous and rigorous, with a genuine desire to learn and contribute in an international environment.\n🚀 Why could this experience make a real difference?\nThis V.I.E. is much more than just an opportunity to work abroad.\nOver two years, you will have the opportunity to:\nDiscover the financial operations of an international industrial site;\nWork with both local and Group-level stakeholders;\nRapidly develop your expertise in industrial management control;\nGain autonomy and take on increasing responsibilities;\nEnjoy a valuable professional and personal experience in Mexico.\n📍 Key information\nLocation: San Luis Potosí, Mexico (to be confirmed)\nDuration: 18-24 months\nContract: V.I.E.\nEnvironment: Finance / Industrial Management Control / International\nReady to take your career international?\nJoin us in Mexico!",
     "creationDate": "2026-11-27T12:40:06Z",
     "missionStartDate": "2027-04-01T00:00:00",
@@ -381,58 +374,9 @@
     "activitySectorOfferId": 0,
     "levelStudyIds": null,
     "specialization": [
-      "5",
-      "8",
-      "9",
-      "199",
-      "200",
-      "201",
-      "205"
+      "[\"5\",\"8\",\"9\",\"199\",\"200\",\"201\",\"205\"]"
     ],
-    "specializations": [
-      {
-        "specializationId": "5",
-        "specializationParentId": "19",
-        "specializationLabel": "Audit",
-        "specializationLabelEn": "Auditing"
-      },
-      {
-        "specializationId": "8",
-        "specializationParentId": "19",
-        "specializationLabel": "Comptabilité - Gestion",
-        "specializationLabelEn": "Accounting - Management"
-      },
-      {
-        "specializationId": "9",
-        "specializationParentId": "19",
-        "specializationLabel": "Contrôle de Gestion",
-        "specializationLabelEn": "Management Auditing"
-      },
-      {
-        "specializationId": "199",
-        "specializationParentId": "19",
-        "specializationLabel": "Analyste crédit",
-        "specializationLabelEn": "Credit management"
-      },
-      {
-        "specializationId": "200",
-        "specializationParentId": "19",
-        "specializationLabel": "Direction financière (DAF, RAF)",
-        "specializationLabelEn": "Finance department"
-      },
-      {
-        "specializationId": "201",
-        "specializationParentId": "19",
-        "specializationLabel": "Expertise comptable",
-        "specializationLabelEn": "Certified accounting"
-      },
-      {
-        "specializationId": "205",
-        "specializationParentId": "19",
-        "specializationLabel": "Contrôle de gestion industriel",
-        "specializationLabelEn": "Industrial controlling"
-      }
-    ],
+    "specializations": null,
     "missionDescription": "Rejoignez-nous et boostez votre carrière !\r\n\r\nNous recrutons un Performance Manager pour renforcer notre équipe au siège situé à Madrid. Dans ce rôle stratégique, vous travaillerez en étroite collaboration avec nos équipes locales et internationales pour soutenir la croissance continue du groupe. Vous aurez l'opportunité de déployer des outils de gestion et de contrôle pour plusieurs périmètres internationaux dans un environnement dynamique et en constante évolution.\r\n\r\nVotre mission : Contribuer à l’expansion internationale du groupe !\r\n\r\nEn tant que Performance Manager International, vos principales missions seront :\r\n\r\n- Participer à l’élaboration des KPIs hebdomadaires pour différents pays et régions.\r\n- Créer et déployer des tableaux de bord pour mesurer la performance dans de nouveaux marchés internationaux.\r\n- Rédiger et formaliser des processus opérationnels afin d'optimiser les performances des équipes.\r\n- Déployer et administrer notre CRM dans de nouveaux périmètres internationaux.\r\n- Fournir un support, accompagnement et formation aux équipes locales dans différents pays.\r\n- Réaliser des analyses et contrôles divers sur les performances internationales et proposer des solutions d’amélioration.\r\n\r\nCe que nous offrons :\r\n\r\n- Un rôle stratégique, avec une forte exposition internationale.\r\n- Un environnement innovant et stimulant, au sein d’un groupe en pleine croissance.\r\n- Des possibilités d’évolution rapide dans un contexte de forte dynamique.\r\n\r\nNotre entreprise est un acteur majeur dans son secteur, avec une présence internationale croissante. Nous sommes en forte expansion et recherchons des talents pour accompagner cette croissance.",
     "creationDate": "2026-11-27T11:35:03Z",
     "missionStartDate": "2027-02-01T00:00:00",
@@ -493,16 +437,9 @@
     "activitySectorOfferId": 0,
     "levelStudyIds": null,
     "specialization": [
-      "205"
+      "[\"205\"]"
     ],
-    "specializations": [
-      {
-        "specializationId": "205",
-        "specializationParentId": "19",
-        "specializationLabel": "Contrôle de gestion industriel",
-        "specializationLabelEn": "Industrial controlling"
-      }
-    ],
+    "specializations": null,
     "missionDescription": "1. Analyse des coûts, des marges et de la performance industrielle\n Aller au-delà du constat financier pour comprendre les causes opérationnelles des écarts et identifier les actions correctives pertinentes.\n2. Développement du pilotage de la performance des ateliers\nMettre à disposition des managers des outils leur permettant de comprendre les performances de leurs ateliers et de prioriser les actions d'amélioration.\n3. Contribution au déploiement du nouvel ERP\nFaire de l'ERP un véritable outil d'aide à la décision, et non simplement un système de collecte de données.\n4. Suivi budgétaire et analyse financière\nProduire une information financière fiable, compréhensible et directement utilisable pour la prise de décision.\n5. Participation aux projets de développement industriel\nApporter une vision économique structurée aux projets de développement du site.",
     "creationDate": "2026-11-27T09:40:44Z",
     "missionStartDate": "2027-02-01T00:00:00",
@@ -5498,65 +5435,9 @@
     "activitySectorOfferId": 0,
     "levelStudyIds": null,
     "specialization": [
-      "8",
-      "26",
-      "109",
-      "200",
-      "201",
-      "245",
-      "248",
-      "259"
+      "[\"8\",\"26\",\"109\",\"200\",\"201\",\"245\",\"248\",\"259\"]"
     ],
-    "specializations": [
-      {
-        "specializationId": "8",
-        "specializationParentId": "19",
-        "specializationLabel": "Comptabilité - Gestion",
-        "specializationLabelEn": "Accounting - Management"
-      },
-      {
-        "specializationId": "26",
-        "specializationParentId": "216",
-        "specializationLabel": "Communication",
-        "specializationLabelEn": "Communication"
-      },
-      {
-        "specializationId": "109",
-        "specializationParentId": "193",
-        "specializationLabel": "Gestion de Projets",
-        "specializationLabelEn": "Project Management"
-      },
-      {
-        "specializationId": "200",
-        "specializationParentId": "19",
-        "specializationLabel": "Direction financière (DAF, RAF)",
-        "specializationLabelEn": "Finance department"
-      },
-      {
-        "specializationId": "201",
-        "specializationParentId": "19",
-        "specializationLabel": "Expertise comptable",
-        "specializationLabelEn": "Certified accounting"
-      },
-      {
-        "specializationId": "245",
-        "specializationParentId": "24",
-        "specializationLabel": "Architecture des systèmes d'information",
-        "specializationLabelEn": "IT architecture / Cloud and virtualisation"
-      },
-      {
-        "specializationId": "248",
-        "specializationParentId": "24",
-        "specializationLabel": "Développement logiciel",
-        "specializationLabelEn": "Software development"
-      },
-      {
-        "specializationId": "259",
-        "specializationParentId": "19",
-        "specializationLabel": "Finance",
-        "specializationLabelEn": "Finance"
-      }
-    ],
+    "specializations": null,
     "missionDescription": "Présentation de la société :\n\nBig Bang est une société d’experts-conseils qui aide les organisations à optimiser et à simplifier les processus par la planification d’une stratégie numérique, par le déploiement de solutions d’affaires et par la réalisation d’harmonisation organisationnelle. Notre objectif est de créer de la valeur tangible pour nos clients en les aidant à rationaliser les systèmes opérationnels, notamment par l’interconnexion de l’information entre les systèmes, par l’unification de la stratégie et de la technologie, et par le soutien au développement de l’expertise organisationnelle. Nous avons pour vision d’offrir à chaque personne de chaque organisation un accès direct à l’information qui lui permet de faire le meilleur travail possible, et ce, en tout temps et n’importe où. Grâce à notre siège à Montréal (Canada) et à nos bureaux en France, à l’île Maurice, à Toronto et aux États-Unis, nous servons des entreprises de toutes tailles partout dans le monde.\n\n\nPoste et missions :\n\n Rôle:\nAnalyser les besoins d'affaires, les exigences et les processus et participer à la configuration des solutions infonuagiques pour combler et surpasser les attentes du client. Participer à l'implantation ou à l'intégration de différents systèmes tels que les plateformes de commerce électronique et de marketing, les logiciels de comptabilité et de paie et les solutions pour la gestion de la fabrication, de l'approvisionnement et de l'entreposage.\n\nResponsabilités principales:\n\nOpérations (70%)\nAnalyser les besoins d'affaires, les requis, les flux de travaux, les processus et les applications des clients\nDéfinir, cadrer et documenter les solutions appropriées pour améliorer, automatiser et accélérer l'amélioration des processus\nConfigurer, tester, déployer, soutenir et dépanner les systèmes applicatifs pour répondre aux exigences des processus d'affaires\nAnalyser les exigences en production de rapports, faciliter le développement et la validation de rapports\nCommuniquer régulièrement avec les gestionnaires de projet à propos de l'état d'avancement du travail en cours\n\nService à la clientèle (15%)\nAssurer un service à la clientèle hors pair en respectant nos meilleures pratiques\nAgir en tant que soutien primaire pour les clients actuels\nRépondre aux appels des clients et fournir une aide immédiate pour les demandes urgentes\n\nVentes (10%)\nConfigurer les environnements de démonstration servant à la présentation des solutions infonuagiques aux clients potentiels\nDévelopper des fonctionnalités particulières selon les exigences spécifiques de clients potentiels et adapter des échantillons de données à leur industrie\nDocumenter l'énoncé des travaux\nDonner des présentations aux clients potentiels à propos de solutions particulières ou de domaines d'expertise pointus\n\nGestion des connaissances (5%)\nÉlaborer des plans de formations basés sur les spécifications du client\nAssurer la formation des usagers durant les projets d'implémentation\nCoacher les collègues junior sur les solutions pourvues et supportées par l'organisation\nPréparer des présentations à l'interne à propos des leçons apprises lors de projets pour clients, des tendances et meilleures pratiques de l'industrie, trucs et astuces et nouvelles capabilités des systèmes\nOrganiser et mener des séances de travail pour utilisateurs expérimentés",
     "creationDate": "2026-10-13T12:33:17Z",
     "missionStartDate": "2027-03-01T00:00:00",
