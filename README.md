@@ -8,7 +8,7 @@ chaque nouvelle offre détectée.
 
 **[Voir la page de consultation (plus agréable à lire)](https://nathan-nlb.github.io/vie-watcher/)**
 
-Dernière vérification : **30/11/2026 11:45:46**, 92 offre(s) actuellement en ligne.
+Dernière vérification : **30/11/2026 12:01:09**, 93 offre(s) actuellement en ligne.
 
 Clique sur une offre ci-dessous pour dérouler la fiche de poste complète.
 
@@ -185,6 +185,62 @@ Personal Attributes
 •	Strong intellectual curiosity, attention to detail, and willingness to learn in a demanding environment.
 •	Solid analytical thinking and with a strong sense of ownership
 •	Team oriented and able to thrive in Euro Latina Finance’s collaborative culture
+
+</details>
+
+<details>
+<summary><strong>FP&A Analyst (H/F)</strong> · LOUIS DREYFUS COMPANY DISTRIBUTION FRANCE SAS · ILLERTISSEN, ALLEMAGNE · 3 027,63 €/mois</summary>
+
+- **Entreprise :** LOUIS DREYFUS COMPANY DISTRIBUTION FRANCE SAS
+- **Lieu :** ILLERTISSEN, ALLEMAGNE
+- **Indemnité :** 3 027,63 €/mois
+- **Durée de la mission :** 12 mois (Du 1 févr. 2027 au 1 févr. 2028)
+- **Publiée le :** 30/11/2026
+- **Lien vers l'offre :** [https://mon-vie-via.businessfrance.fr/offres/243858](https://mon-vie-via.businessfrance.fr/offres/243858)
+
+**Description du poste**
+
+Potential long-term career opportunities within LDC (Germany, France, Switzerland).
+Louis Dreyfus Company is a leading merchant and processor of agricultural goods. Our activities span the entire value chain from farm to fork, across a broad range of business lines, we leverage our global reach and extensive asset network to serve our customers and consumers around the world. Structured as a matrix organization of six geographical regions and ten platforms, Louis Dreyfus Company is active in over 100 countries and employs approximately 19,000 people globally.
+The Illertissen facility will continue its legacy of innovation in food and health ingredients, drive new advancements and deliver high-quality products to meet evolving consumer demand and contribute to LDC's sector growth strategies.
+
+We are seeking a highly motivated individual to join our Finance taskforce in Illertissen, reporting to our Global FP&A Food & Feed Solutions manager. This role will be key in bridging Group requirements to local capabilities, with the aim of enhancing our Food and Health Ingredient financial organization by assessing, analyzing, understanding, explaining, and forecasting business performance. As a pivot between Global and local, this role will also serve projects, answer local Management questions, at the boundaries of Finance, Strategy & Planning.
+
+The role involves supporting the local Finance team in various transversal topics, the local Management and operations in adhoc analysis and coordination with various teams in Germany and in regional headquarters
+
+This position offers the opportunity to learn and grow in a dynamic and motivating environment. The individual will interact daily with various teams at different levels of seniority.
+
+This role is unique as it sits at the intersection of global and local finance as well as local Management, offering direct exposure to senior stakeholders across regions and functions. The successful candidate will contribute to further developing understanding of this newly integrated business.
+
+**Profil recherché**
+
+Education : • Top-class business or engineering school graduate
+• Master's degree in Finance
+• Strong appetite for financial analysis and corporate finance topics
+• Proficiency with excel modeling, power query and power BI, and powerpoint
+Experience : 
+• Internships in corporate finance (audit, transaction services, financial department of a big Corporate)
+• Previous experience in an international and dynamic environment is a plus.
+• Demonstrated ability to work independently and manage projects from end to end.
+
+Knowledge /Technical & Functional skills
+●	Strong appetite for financial analysis and corporate finance topics
+●	Proficiency with excel modeling, PowerPoint, Power Bi. Knowledge of Python is a plus. 
+●	Ability to quickly master Finance IT tools (Onestream, SAP…)
+
+Soft skills : 
+●	We would like someone willing to learn and grow in a passionate and varied environment
+●	We want someone autonomous, able to take initiatives. Even though you will be managed and helped anytime, high pressure and constant need to prioritize tasks will require those skills.
+●	We would like you to manage complex multiple information and to adapt to multiple stakeholders
+●	We imagine you: proactive, energetic, highly motivated, hard-worker and rigorous
+●	Flexibility in work and multi-tasking abilities
+●	Ability to work autonomously and take ownership in a fast-paced and evolving environment.
+●	Strong sense of initiative and proactive problem-solving mindset.
+●	Ability to prioritize multiple tasks and stakeholders with limited supervision.
+●	Fluent written and verbal English & German skills
+Note: 
+●	Starting date: ASAP.
+●	High exposure to local and global management.
 
 </details>
 
