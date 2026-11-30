@@ -8,7 +8,7 @@ chaque nouvelle offre détectée.
 
 **[Voir la page de consultation (plus agréable à lire)](https://nathan-nlb.github.io/vie-watcher/)**
 
-Dernière vérification : **30/11/2026 04:01:11**, 92 offre(s) actuellement en ligne.
+Dernière vérification : **30/11/2026 04:15:55**, 90 offre(s) actuellement en ligne.
 
 Clique sur une offre ci-dessous pour dérouler la fiche de poste complète.
 
@@ -5209,86 +5209,6 @@ Esprit d'équipe et collaboration.
 Proactivité et autonomie.
 Capacité d'adaptation dans un environnement international et multiculturel.
 Cette mission s'adresse à un(e) candidat(e) souhaitant acquérir une expérience internationale en finance d'entreprise et développer une expertise en pilotage de la performance, budgétisation, prévisions financières et aide à la décision.
-
-</details>
-
-<details>
-<summary><strong>Distribution Support Officer (H/F)</strong> · AMUNDI ASSET MANAGEMENT · LUXEMBOURG, LUXEMBOURG · 3 152,69 €/mois</summary>
-
-- **Entreprise :** AMUNDI ASSET MANAGEMENT
-- **Lieu :** LUXEMBOURG, LUXEMBOURG
-- **Indemnité :** 3 152,69 €/mois
-- **Durée de la mission :** 12 mois (Du 1 janv. 2027 au 1 janv. 2028)
-- **Publiée le :** 30/10/2026
-- **Compatibilité avec ton profil :** 45 % — Le profil de Nathan est fortement orienté vers le contrôle de gestion opérationnel et financier, tandis que l'offre chez Amundi est axée sur le support commercial, la gestion de contrats de distribution et l'onboarding client dans l'asset management. Bien que ses compétences analytiques, son niveau d'anglais et son ouverture à l'international correspondent aux attentes, le cœur de métier de l'offre s'éloigne sensiblement de son expertise en FP&A.
-- **Lien vers l'offre :** [https://mon-vie-via.businessfrance.fr/offres/247765](https://mon-vie-via.businessfrance.fr/offres/247765)
-
-**Description du poste**
-
-Within Amundi Luxembourg’s Business and Products Division, the VIE will contribute to the cross-boarder commercial development of Private Assets investment solutions within the Amundi Group.
-The role will contribute to the preparation and coordination of cross-border commercial initiatives, the follow-up of existing clients and funds, and the smooth execution of internal processes linked to product launches, client requests and cross-functional coordination, with a specific focus on Private Assets products and on the onboarding of clients into this asset class.
-
-Responsibilities of the role include but are not limited to:: 
-
-In coordination with Sales, the relevant client service officer and internal departments (legal, compliance, middle office, etc.…), support the set-up of contracts relating to distribution activities performed by distributors acting as fund sellers, users, or both, monitoring of requests to amend or set up brand new contracts 
--Make sure contractual obligations, particularly all aspects regarding remuneration and Client reporting needs are in line with internal processes and procedures and products regulatory requirements; 
--Respond to requests from both internal stakeholders, such as Sales and Product Specialists, and external clients, such as distributors.
--Support the handling and follow-up of client requests in coordination with the relevant client service officer/local teams.
--Contribute to the preparation of periodic reporting, presentations and ad hoc deliverables, notably in support of client onboarding in this new asset class.
--Contribute to the coordination of cross-functional projects and internal initiatives.
--Assist with meeting preparation, agenda setting, minute taking and action tracking.
--Support the standardization and improvement of business support processes.
--Ensure consistency with internal governance, procedures and Group standards.
-
-**Profil recherché**
-
--	Excellent communication, problem-solving and analytical skills.
--	Rigorous, reliable and service-oriented mindset.
--	Good project management skills.
--	Strong motivation and intellectual curiosity.
--	Familiarity with asset management products, particularly Private Assets, fund structures or distribution processes, would be a plus.
--	Comfortable working in an international environment.
--	Ability to interact with senior management in a matrix organization.
--	Team spirit, proactivity and adaptability.
-
-</details>
-
-<details>
-<summary><strong>Business Controller (H/F)</strong> · LABORATOIRES URGO HEALTHCARE · BOLOGNE, ITALIE · 3 003,87 €/mois</summary>
-
-- **Entreprise :** LABORATOIRES URGO HEALTHCARE
-- **Lieu :** BOLOGNE, ITALIE
-- **Indemnité :** 3 003,87 €/mois
-- **Durée de la mission :** 12 mois (Du 1 janv. 2027 au 1 janv. 2028)
-- **Publiée le :** 30/10/2026
-- **Compatibilité avec ton profil :** 90 % — Le profil de Nathan correspond parfaitement aux attentes avec son master en contrôle de gestion, ses deux ans d'expérience significative en finance et sa maîtrise d'Excel. Seul un léger écart géographique existe, l'offre étant située en Italie alors qu'il cible notamment l'Espagne, mais son niveau d'anglais courant compense largement.
-- **Lien vers l'offre :** [https://mon-vie-via.businessfrance.fr/offres/247759](https://mon-vie-via.businessfrance.fr/offres/247759)
-
-**Description du poste**
-
-Agave est une filiale du Groupe Urgo spécialisée dans les dispositifs médicaux à destination des professionnels de santé. Dans un contexte de croissance de l'activité et de transformation de ses outils de gestion, Agave renforce son équipe Finance et recherche un(e) V.I.E Business Controller pour accompagner les équipes locales sur des enjeux de pilotage de la performance et de transformation des processus financiers.
-Rattaché(e) à la Direction Finance d'Agave, vous accompagnez les équipes Finance et Contrôle de Gestion dans leurs activités quotidiennes ainsi que dans plusieurs projets structurants.
-
-Vos principales responsabilités seront les suivantes :
-
-Participer à la production et à l'analyse des reportings financiers mensuels.
-Contribuer au suivi des indicateurs de performance de l'entreprise.
-Accompagner le processus budgétaire et les exercices de prévisions.
-Réaliser des analyses ad hoc à destination des équipes Finance et de la Direction Générale.
-Participer au suivi des activités de contrôle interne et de conformité.
-Contribuer à l'amélioration continue des processus financiers.
-Accompagner les équipes dans le cadre du projet de transformation SAP et participer aux travaux préparatoires liés à son déploiement.
-Assurer un support transverse aux différentes fonctions de l'entreprise (Finance, Supply Chain, Commercial, Marketing).
-
-**Profil recherché**
-
-Diplômé(e) d'une école de commerce, d'ingénieur ou d'un Master Universitaire avec une spécialisation Finance, Contrôle de Gestion ou Audit.
-Première expérience (stage, alternance ou premier emploi) en contrôle de gestion, audit ou finance d'entreprise.
-Bonne maîtrise d'Excel et appétence pour les outils d'analyse de données.
-Connaissances des ERP (SAP serait un plus).
-Excellentes capacités analytiques et esprit de synthèse.
-Rigueur, autonomie et sens de l'organisation.
-Bon relationnel et capacité à travailler dans un environnement international.
 
 </details>
 
