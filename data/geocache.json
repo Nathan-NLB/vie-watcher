@@ -785,5 +785,10 @@
   "ville|pekin|chine": {
     "lat": 39.9057136,
     "lon": 116.3912972
+  },
+  "entreprise|stmicroelectronics france|bouskoura|maroc": null,
+  "ville|bouskoura|maroc": {
+    "lat": 33.456443,
+    "lon": -7.650666
   }
 }

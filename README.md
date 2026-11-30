@@ -8,11 +8,56 @@ chaque nouvelle offre détectée.
 
 **[Voir la page de consultation (plus agréable à lire)](https://nathan-nlb.github.io/vie-watcher/)**
 
-Dernière vérification : **30/11/2026 09:45:55**, 91 offre(s) actuellement en ligne.
+Dernière vérification : **30/11/2026 10:01:19**, 92 offre(s) actuellement en ligne.
 
 Clique sur une offre ci-dessous pour dérouler la fiche de poste complète.
 
 ---
+
+<details>
+<summary><strong>VIE - MAROC - Contrôle financier Accounting + Manufacturing (H/F)</strong> · STMICROELECTRONICS FRANCE · BOUSKOURA, MAROC · 1 962,71 €/mois</summary>
+
+- **Entreprise :** STMICROELECTRONICS FRANCE
+- **Lieu :** BOUSKOURA, MAROC
+- **Indemnité :** 1 962,71 €/mois
+- **Durée de la mission :** 12 mois (Du 1 mars 2027 au 1 mars 2028)
+- **Publiée le :** 30/11/2026
+- **Compatibilité avec ton profil :** 90 % — Le profil correspond parfaitement aux attentes avec un Master en contrôle de gestion, 2 ans d'expérience pertinente en finance et la maîtrise d'Excel et Power BI. Les compétences en reporting et analyse des coûts s'alignent très bien avec les exigences du poste, bien que l'offre soit basée au Maroc et non en Espagne.
+- **Lien vers l'offre :** [https://mon-vie-via.businessfrance.fr/offres/248930](https://mon-vie-via.businessfrance.fr/offres/248930)
+
+**Description du poste**
+
+A PROPOS DE VOTRE MISSION
+
+Vous contribuerez à la fiabilité financière et à la performance opérationnelle de l'entreprise en intervenant à la fois sur les activités comptables et les processus de contrôle de gestion industrielle. Vous jouerez un rôle clé dans la garantie de données financières fiables, d'un reporting réalisé dans les délais et d'une maîtrise efficace des coûts dans un environnement de production.
+
+Vous travaillerez en étroite collaboration avec l'équipe Finance, les équipes de production et les autres fonctions de l'entreprise afin de suivre les coûts, analyser les écarts et participer aux activités de clôture mensuelle.
+
+Participer aux activités comptables quotidiennes : traitement des factures, rapprochements, écritures comptables et suivi des éléments en suspens.
+Contribuer aux clôtures mensuelles, trimestrielles et annuelles afin de garantir un reporting financier précis et réalisé dans les délais.
+Suivre les coûts de fabrication, analyser les écarts et participer au pilotage de la performance industrielle par rapport au budget et aux prévisions.
+Préparer et maintenir les rapports financiers, tableaux de bord et indicateurs clés de performance (KPI) destinés au management.
+Collaborer avec les équipes opérationnelles et industrielles afin d'assurer la cohérence entre les données de production et les données financières.
+Participer aux activités de valorisation des stocks, d'analyse des niveaux de stock et de comptabilité analytique.
+Contribuer à l'amélioration des contrôles internes, des processus et des outils afin d'accroître l'efficacité et la fiabilité des données.
+Accompagner les audits en préparant la documentation nécessaire et en répondant aux demandes des auditeurs internes et externes.
+Participer à des projets transverses visant à améliorer les processus financiers et la performance industrielle;
+
+**Profil recherché**
+
+A PROPOS DE VOUS
+
+Diplôme Bac+5 (Master) en Finance, Comptabilité, Gestion d'entreprise ou domaine équivalent.
+1 à 2 ans d'expérience en finance, comptabilité, contrôle de gestion industriel ou finance industrielle.
+Bonne connaissance des principes comptables et du contrôle des coûts dans un environnement industriel.
+Solides capacités d'analyse et sens du détail.
+Maîtrise d'Excel, Power BI et des outils bureautiques courants ; une expérience sur un ERP (SAP) est un atout.
+Capacité à manipuler de grands volumes de données et à les transformer en informations exploitables pour la prise de décision.
+Bonnes compétences en communication et aptitude à collaborer avec les équipes Finance et Opérations.
+Anglais professionnel, à l'écrit comme à l'oral.
+Autonomie, rigueur et envie d'apprendre dans un environnement dynamique et exigeant.
+
+</details>
 
 <details>
 <summary><strong>VIE - Financial Systems Specialist (H/F)</strong> · AIRBUS · PEKIN, CHINE · 2 955,12 €/mois</summary>
