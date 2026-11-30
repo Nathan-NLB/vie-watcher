@@ -790,5 +790,10 @@
   "ville|bouskoura|maroc": {
     "lat": 33.456443,
     "lon": -7.650666
+  },
+  "entreprise|arcelormittal france|queretaro|mexique": null,
+  "ville|queretaro|mexique": {
+    "lat": 20.8052225,
+    "lon": -99.8837376
   }
 }

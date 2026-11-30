@@ -8,11 +8,49 @@ chaque nouvelle offre détectée.
 
 **[Voir la page de consultation (plus agréable à lire)](https://nathan-nlb.github.io/vie-watcher/)**
 
-Dernière vérification : **30/11/2026 12:01:09**, 93 offre(s) actuellement en ligne.
+Dernière vérification : **30/11/2026 12:15:53**, 94 offre(s) actuellement en ligne.
 
 Clique sur une offre ci-dessous pour dérouler la fiche de poste complète.
 
 ---
+
+<details>
+<summary><strong>Junior Finance Controller (H/F)</strong> · ARCELORMITTAL FRANCE · QUERETARO, MEXIQUE · 3 221,54 €/mois</summary>
+
+- **Entreprise :** ARCELORMITTAL FRANCE
+- **Lieu :** QUERETARO, MEXIQUE
+- **Indemnité :** 3 221,54 €/mois
+- **Durée de la mission :** 12 mois (Du 1 mars 2027 au 1 mars 2028)
+- **Publiée le :** 30/11/2026
+- **Compatibilité avec ton profil :** 90 % — Le profil de Nathan correspond parfaitement aux attentes de l'offre grâce à sa formation en contrôle de gestion, son excellente maîtrise d'Excel et son niveau d'anglais courant. Ses 2 ans d'expérience réussie en autonomie complète chez KOAD Industries constituent un atout fort, même si l'offre se situe au Mexique et requiert la maîtrise future de SAP.
+- **Lien vers l'offre :** [https://mon-vie-via.businessfrance.fr/offres/248934](https://mon-vie-via.businessfrance.fr/offres/248934)
+
+**Description du poste**
+
+Support daily Finance and Accounting activities for the Mexico operation.
+Assist with financial reporting, reconciliations, closing activities, and preparation of financial information.
+Support internal controls and ensure appropriate documentation and compliance with company procedures.
+Support SAP-related Finance activities and help improve the use of systems and processes.
+Assist with accounts receivable, accounts payable, cash management, and intercompany processes.
+Prepare financial analyses and reports to support management decision-making.
+Support budgeting, forecasting, and monitoring of actual results.
+Assist with internal and external audit requirements.
+Work closely with Finance colleagues in Mexico, the United States, and other countries.
+Identify opportunities to improve, standardize, and automate Finance processes.
+Support other Finance projects and activities according to business needs.
+
+**Profil recherché**
+
+Bachelor’s degree in Finance, Accounting, Business Administration, Economics, or a related field.
+Advanced English, with the ability to communicate effectively in meetings, emails, and presentations.
+Strong knowledge of Microsoft Office, particularly Excel.
+Good analytical and problem-solving skills.
+Strong communication and interpersonal skills.
+Organized, detail-oriented, and able to manage priorities.
+Proactive attitude and willingness to learn and take on new responsibilities.
+Interest in developing a career within an international company and multicultural environment.
+
+</details>
 
 <details>
 <summary><strong>VIE - MAROC - Contrôle financier Accounting + Manufacturing (H/F)</strong> · STMICROELECTRONICS FRANCE · BOUSKOURA, MAROC · 1 962,71 €/mois</summary>
