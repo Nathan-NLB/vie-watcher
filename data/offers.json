@@ -273,6 +273,69 @@
     "dateCandidature": null
   },
   {
+    "id": 245372,
+    "organizationName": "EURO LATINA FINANCE",
+    "missionTitle": "VIE Analyst M&A | Latin America (Portuguese speaking) (H/F)",
+    "missionDuration": 9,
+    "viewCounter": 0,
+    "candidateCounter": 0,
+    "missionType": "VIE",
+    "missionTypeEn": "VIE",
+    "organizationPresentation": "",
+    "organizationUrlImage": "",
+    "organizationImage": null,
+    "organizationPathImage": null,
+    "pathImage": null,
+    "image": null,
+    "activitySectorN1": null,
+    "activitySectorN2": null,
+    "activitySectorN3": null,
+    "activitySectorN1Id": 0,
+    "ca": null,
+    "effectif": 0,
+    "effectifFiscal": "0",
+    "effectifInd": "3",
+    "effectifConso": "1",
+    "organizationCountryCounter": "0",
+    "organizationExpertise": null,
+    "cityAffectationId": 0,
+    "cityName": "SAO PAULO",
+    "cityNameEn": "SAO PAULO",
+    "activitySectorOfferId": 0,
+    "levelStudyIds": null,
+    "specialization": [
+      "[\"259\",\"318\"]"
+    ],
+    "specializations": null,
+    "missionDescription": "VIE Analyst M&A | Latin America (Portuguese speaking)\r\n\r\n\r\n\r\nRole Overview:\r\n \r\n\r\nEuro Latina Finance is seeking an M&A Analyst to join its execution team in São Paulo. This role offers the opportunity to work on high-profile transactions in Latin America, primarily Brazil and Colombia in a wide array of sectors. He/shell will work with our senior teams across different countries and will play a pivotal role in supporting deal execution, managing intern(s), and contributing to business development efforts.\r\n\r\nThis position is suited for an execution driven M&A professional who thrives in a fast paced, entrepreneurial environment and is keen to grow in a truly multicultural team.\r\n\r\nKey Responsibilities:\r\n\r\n1. Financial Analysis & Modeling\r\n•\tAnalyze companies’ financial statements\r\n•\tBuild and maintain detailed financial models \r\n\r\n2. Transaction Execution\r\n•\tSupport execution across different phases of M&A transactions\r\n•\tPrepare core transaction materials, including Teasers, CIMs, Management Presentations, Pitch Books, and investor/buyer lists.\r\n•\tConduct financial, strategic, and market analyses to support positioning and valuation\r\n•\tCoordinate due diligence processes, manage data rooms, and track Q&A with internal and external stakeholders.\r\n\r\n3. Client & Business Development Support\r\n•\tAssist in the preparation of proposals, pitch materials, and presentations for existing clients and prospects.\r\n•\tContribute to sector research, market updates, and strategic analyses to support origination efforts.\r\n\r\nManagement of Interns\r\n•\tSupervise and review intern(s)’ work, providing guidance and quality control\r\n\r\nWhy Join Euro Latina Finance?\r\n\r\n\r\n•\tGlobal and multicultural team based in three different locations across Latin America and Europe and led by its founder & CEO\r\n•\tGrowing company with a solid pipeline and deal flow perspective\r\n•\tVast array of sectors and mandates \r\n•\tOpportunity to work within a collegial culture that puts people first\r\n•\tPossibility to move to different offices within the firm in the future\r\n\r\nCompany description\r\nEstablished in 2010, Euro Latina Finance is an independent financial advisory firm specialized in cross-border transactions between Europe and Latin America.\r\nHeadquartered in Paris, with offices in São Paulo and Bogotá, Euro Latina Finance provides tailor-made M&A and strategic advice to a portfolio of blue-chip clients. The firm specializes in cross-border M&A transactions across a wide array of sectors between Europe/US and Latin America with values ranging from US$100mm – US$1bn+. \r\nSince its inception, Euro Latina Finance has advised c.30 successful transactions out of a total of c. 80 M&A projects.\r\nMore information: https://www.eurolatinafinance.com/ and https://www.eurolatinafinance.com/career",
+    "creationDate": "2026-08-24T11:55:10Z",
+    "missionStartDate": "2027-03-01T00:00:00",
+    "missionEndDate": "2027-12-01T00:00:00",
+    "startBroadcastDate": "2026-11-30T00:00:00",
+    "durationBroadcast": 30,
+    "endBroadcastDate": "2026-12-30T00:00:00",
+    "organizationId": 0,
+    "missionProfile": "Required:\n\n•\t2-4 year prior experience in M&A, preferably from a top-tier investment bank, a leading PE fund or a Transaction Services firm\n•\tTop academic performance in a leading Business or Engineering school\n•\tFluency in Portuguese, English and French\n•\tExcellent written and verbal communication skills\n•\tExcellent Excel / Power Point / Word skills\n\nPreferred:\n•\tPrior exposure to Latin America\n•\tFluency in Spanish\n\nPersonal Attributes\n\n•\tHighly motivated and proactive\n•\tStrong intellectual curiosity, attention to detail, and willingness to learn in a demanding environment.\n•\tSolid analytical thinking and with a strong sense of ownership\n•\tTeam oriented and able to thrive in Euro Latina Finance’s collaborative culture",
+    "countryId": "BR",
+    "countryName": "BRESIL",
+    "countryNameEn": "BRAZIL",
+    "reference": "VIE245372",
+    "contactFirstName": "",
+    "contactLastName": "",
+    "contactCivility": "",
+    "contactName": "Madame Marie LEDRU",
+    "indemnite": 2743.28,
+    "teleworkingAvailable": false,
+    "socialReach": false,
+    "idMotifDesactivationOffre": 0,
+    "contactEmail": "rh@eurolatinafinance.com",
+    "cityAffectation": "",
+    "idNomenclatureSecteur": null,
+    "externalJobId": "",
+    "contactURL": "",
+    "dateCandidature": null
+  },
+  {
     "id": 248881,
     "organizationName": "MAISON KYKA",
     "missionTitle": "Contrôleur·euse de gestion (H/F)",
@@ -1753,107 +1816,9 @@
     "activitySectorOfferId": 0,
     "levelStudyIds": null,
     "specialization": [
-      "21",
-      "70",
-      "90",
-      "109",
-      "137",
-      "147",
-      "195",
-      "205",
-      "238",
-      "264",
-      "318",
-      "319",
-      "344",
-      "312"
+      "[\"21\",\"70\",\"90\",\"109\",\"137\",\"147\",\"195\",\"205\",\"238\",\"264\",\"318\",\"319\",\"344\",\"312\"]"
     ],
-    "specializations": [
-      {
-        "specializationId": "21",
-        "specializationParentId": "193",
-        "specializationLabel": "Management",
-        "specializationLabelEn": "Management"
-      },
-      {
-        "specializationId": "70",
-        "specializationParentId": "196",
-        "specializationLabel": "Génie Civil – Travaux publics",
-        "specializationLabelEn": "Civil Engineering - Public Works"
-      },
-      {
-        "specializationId": "90",
-        "specializationParentId": "89",
-        "specializationLabel": "Immobilier",
-        "specializationLabelEn": "Real Estate"
-      },
-      {
-        "specializationId": "109",
-        "specializationParentId": "193",
-        "specializationLabel": "Gestion de Projets",
-        "specializationLabelEn": "Project Management"
-      },
-      {
-        "specializationId": "137",
-        "specializationParentId": "255",
-        "specializationLabel": "Industrie du Bois",
-        "specializationLabelEn": "Wood Industry"
-      },
-      {
-        "specializationId": "147",
-        "specializationParentId": "89",
-        "specializationLabel": "Services aux entreprises",
-        "specializationLabelEn": "Business Services"
-      },
-      {
-        "specializationId": "195",
-        "specializationParentId": "193",
-        "specializationLabel": "Developpement commercial, prospection",
-        "specializationLabelEn": "Business Development"
-      },
-      {
-        "specializationId": "205",
-        "specializationParentId": "19",
-        "specializationLabel": "Contrôle de gestion industriel",
-        "specializationLabelEn": "Industrial controlling"
-      },
-      {
-        "specializationId": "238",
-        "specializationParentId": "100",
-        "specializationLabel": "Recrutement",
-        "specializationLabelEn": "Recruitement"
-      },
-      {
-        "specializationId": "264",
-        "specializationParentId": "58",
-        "specializationLabel": "Gestion de projets industriels",
-        "specializationLabelEn": "Industrial project management"
-      },
-      {
-        "specializationId": "318",
-        "specializationParentId": "19",
-        "specializationLabel": "Finance d'entreprise",
-        "specializationLabelEn": "Finance d'entreprise"
-      },
-      {
-        "specializationId": "319",
-        "specializationParentId": "19",
-        "specializationLabel": "Gestion du patrimoine",
-        "specializationLabelEn": "Gestion du patrimoine"
-      },
-      {
-        "specializationId": "344",
-        "specializationParentId": "214",
-        "specializationLabel": "Gestion du patrimoine - Immobilier",
-        "specializationLabelEn": "Gestion du patrimoine - Immobilier"
-      },
-      {
-        "specializationId": "312",
-        "specializationParentId": "193",
-        "specializationLabel": "Service / relation client",
-        "specializationLabelEn": "Service / relation client"
-      }
-    ],
+    "specializations": null,
     "missionDescription": "Sommaire du poste\n\nNous sommes à la recherche d'une personne polyvalente, dynamique et autonome pour occuper un poste combinant des responsabilités techniques, administratives, commerciales et de gestion.\n\nLa personne recherchée devra être à l'aise avec une grande variété de tâches et être capable de passer d'un dossier à un autre selon les priorités et les besoins de l'entreprise et de son responsable. Elle jouera un rôle important dans le bon fonctionnement des opérations quotidiennes, la gestion des immeubles et des locataires, ainsi que dans le développement des activités commerciales.\n\nCe poste s'adresse à une personne débrouillarde, organisée, proactive et qui aime relever différents défis au quotidien.\n\n\nFonctions principales :\n1. Gestion technique et entretien des bâtiments\n•\tEffectuer des réparations mineures et des travaux d'entretien général dans les bâtiments.\n•\tAssurer le suivi des demandes de réparation et d'entretien.\n•\tEffectuer des inspections visuelles des immeubles et identifier les interventions nécessaires.\n•\tCoordonner, au besoin, les interventions de fournisseurs, d'entrepreneurs et de sous-traitants.\n•\tVeiller au bon état général des installations et des espaces communs.\n2. Gestion immobilière et relations avec les locataires\n•\tAssurer les communications avec les locataires et répondre à leurs demandes.\n•\tEffectuer le suivi des plaintes, requêtes et situations particulières.\n•\tCoordonner les interventions nécessaires auprès des locataires.\n•\tParticiper au suivi des baux, des renouvellements et des dossiers locatifs.\n•\tMaintenir de bonnes relations avec les locataires et assurer un service professionnel.\n3. Développement commercial et prospection\n•\tEffectuer des activités de prospection auprès de clients et partenaires potentiels.\n•\tIdentifier de nouvelles occasions d'affaires.\n•\tCommuniquer avec des clients potentiels et assurer les suivis nécessaires.\n•\tParticiper au développement et à la croissance des activités de l'entreprise.\n•\tEntretenir et développer un réseau de contacts professionnels.\n4. Gestion administrative et suivi de dossiers\n•\tEffectuer diverses tâches administratives et assurer le suivi de différents dossiers.\n•\tPréparer, classer et mettre à jour des documents et des dossiers.\n•\tEffectuer des suivis auprès de fournisseurs, clients, partenaires et autres intervenants.\n•\tParticiper à la préparation de rapports, de soumissions et de documents administratifs.\n•\tAssurer le respect des échéanciers et le suivi des demandes en cours.\n5. Soutien général aux opérations\n•\tParticiper à différentes tâches opérationnelles selon les besoins de l'entreprise.\n•\tPrendre en charge des mandats ponctuels et des projets spéciaux.\n•\tTrouver des solutions pratiques aux problèmes rencontrés au quotidien.\n•\tCollaborer avec les différents intervenants afin d'assurer le bon déroulement des activités.\n•\tFaire preuve de flexibilité et contribuer à toute autre tâche connexe nécessaire au bon fonctionnement de l'entreprise.\n•\tÊtre ouvert à travailler sur des horaires en soirée ou le weekend si nécessaire.",
     "creationDate": "2026-11-23T13:57:58Z",
     "missionStartDate": "2027-03-01T00:00:00",
@@ -5827,37 +5792,9 @@
     "activitySectorOfferId": 0,
     "levelStudyIds": null,
     "specialization": [
-      "259",
-      "318",
-      "320",
-      "322"
+      "[\"259\",\"318\",\"320\",\"322\"]"
     ],
-    "specializations": [
-      {
-        "specializationId": "259",
-        "specializationParentId": "19",
-        "specializationLabel": "Finance",
-        "specializationLabelEn": "Finance"
-      },
-      {
-        "specializationId": "318",
-        "specializationParentId": "19",
-        "specializationLabel": "Finance d'entreprise",
-        "specializationLabelEn": "Finance d'entreprise"
-      },
-      {
-        "specializationId": "320",
-        "specializationParentId": "19",
-        "specializationLabel": "Analyse financière",
-        "specializationLabelEn": "Analyse financière"
-      },
-      {
-        "specializationId": "322",
-        "specializationParentId": "19",
-        "specializationLabel": "Finance internationale",
-        "specializationLabelEn": "Finance internationale"
-      }
-    ],
+    "specializations": null,
     "missionDescription": "Leading French independent pharmaceutical Company, specialised in ethical medicinal products. 92% of Servier’s sales are achieved internationally, with several subsidiary companies abroad. We are looking for V.I.E’s, for our subsidiary in ARGENTINA\nDescription of the mission: \n\tCentralized Management: Single point of contact for all procurement activities for the Argentina affiliate.\n\tSourcing & Negotiation: Lead bidding processes (RFQs/RFPs) and negotiate contracts to optimize costs and quality.\n\tSupplier Relationship Management (SRM): Evaluate risks and monitor the performance of strategic suppliers.\n\tBusiness Partnership: Advise internal departments (Finance, Marketing, Medical, etc.) on their specific procurement needs.\n\tCompliance & Reporting: Ensure adherence to global policies and report key performance indicators (KPIs).\n\nDuration of the mission: 12 months renewable",
     "creationDate": "2026-11-09T13:36:52Z",
     "missionStartDate": "2027-02-01T00:00:00",
@@ -6240,37 +6177,9 @@
     "activitySectorOfferId": 0,
     "levelStudyIds": null,
     "specialization": [
-      "6",
-      "259",
-      "318",
-      "328"
+      "[\"6\",\"259\",\"318\",\"328\"]"
     ],
-    "specializations": [
-      {
-        "specializationId": "6",
-        "specializationParentId": "193",
-        "specializationLabel": "Commerce International",
-        "specializationLabelEn": "International Trade"
-      },
-      {
-        "specializationId": "259",
-        "specializationParentId": "19",
-        "specializationLabel": "Finance",
-        "specializationLabelEn": "Finance"
-      },
-      {
-        "specializationId": "318",
-        "specializationParentId": "19",
-        "specializationLabel": "Finance d'entreprise",
-        "specializationLabelEn": "Finance d'entreprise"
-      },
-      {
-        "specializationId": "328",
-        "specializationParentId": "212",
-        "specializationLabel": "Informatique de Gestion",
-        "specializationLabelEn": "Informatique de Gestion"
-      }
-    ],
+    "specializations": null,
     "missionDescription": "KOORTIS, société de conseil et d’intégration de systèmes d’information, recherche un Business Developer en V.I.E pour accompagner le lancement et le développement de sa filiale en Côte d’Ivoire.\n\nVous souhaitez participer à une aventure entrepreneuriale à l’international et contribuer au développement d’une nouvelle implantation ? Cette mission vous permettra de prendre une part active à notre croissance autour des solutions SAP, Odoo et Salesforce.\n\nEn lien direct avec la direction et avec l’appui de nos équipes de consultants, vous serez amené à :\n- Identifier et prospecter de nouveaux clients en Côte d’Ivoire.\n- Rencontrer les décideurs et comprendre leurs enjeux métiers et leurs besoins en systèmes d’information.\n- Développer les opportunités commerciales, de la première prise de contact à la préparation des offres.\n- Participer aux propositions commerciales et aux soutenances avec nos équipes.\n- Construire un réseau de partenaires locaux et représenter KOORTIS lors d’événements professionnels.\n- Contribuer à la structuration de l’activité commerciale et au développement de la filiale.\nVotre profil\n\nDiplômé d’un Bac+5 en école de commerce, à l’université ou en école d’ingénieurs, vous avez une réelle affinité avec l’informatique, le conseil et l’intégration de systèmes d’information.\n\nVous aimez aller à la rencontre des clients, comprendre leurs activités et construire une relation de confiance. Curieux, organisé et autonome, vous faites preuve d’initiative et souhaitez vous investir pendant un à deux ans dans le développement d’une filiale à l’étranger.\n\nUne première expérience en développement commercial, dans le conseil ou les services numériques serait un atout. Une connaissance des solutions SAP, Odoo ou Salesforce serait également appréciée.\n\nVous bénéficierez de l’accompagnement de la direction et de nos équipes, avec des responsabilités concrètes et la possibilité de suivre les opportunités commerciales jusqu’à leur réalisation.",
     "creationDate": "2026-11-17T19:19:22Z",
     "missionStartDate": "2027-02-01T00:00:00",
@@ -6437,83 +6346,6 @@
     "idNomenclatureSecteur": null,
     "externalJobId": "",
     "contactURL": "https://recrutement.altays-progiciels.com/oddo/fr/acces?NoSociete=149&NoOffre=2897802&NoLangue=1",
-    "dateCandidature": null
-  },
-  {
-    "id": 245372,
-    "organizationName": "EURO LATINA FINANCE",
-    "missionTitle": "VIE Analyst M&A | Latin America (Portuguese speaking) (H/F)",
-    "missionDuration": 9,
-    "viewCounter": 0,
-    "candidateCounter": 0,
-    "missionType": "VIE",
-    "missionTypeEn": "VIE",
-    "organizationPresentation": "",
-    "organizationUrlImage": "",
-    "organizationImage": null,
-    "organizationPathImage": null,
-    "pathImage": null,
-    "image": null,
-    "activitySectorN1": null,
-    "activitySectorN2": null,
-    "activitySectorN3": null,
-    "activitySectorN1Id": 0,
-    "ca": null,
-    "effectif": 0,
-    "effectifFiscal": "0",
-    "effectifInd": "3",
-    "effectifConso": "1",
-    "organizationCountryCounter": "0",
-    "organizationExpertise": null,
-    "cityAffectationId": 0,
-    "cityName": "SAO PAULO",
-    "cityNameEn": "SAO PAULO",
-    "activitySectorOfferId": 0,
-    "levelStudyIds": null,
-    "specialization": [
-      "259",
-      "318"
-    ],
-    "specializations": [
-      {
-        "specializationId": "259",
-        "specializationParentId": "19",
-        "specializationLabel": "Finance",
-        "specializationLabelEn": "Finance"
-      },
-      {
-        "specializationId": "318",
-        "specializationParentId": "19",
-        "specializationLabel": "Finance d'entreprise",
-        "specializationLabelEn": "Finance d'entreprise"
-      }
-    ],
-    "missionDescription": "VIE Analyst M&A | Latin America (Portuguese speaking)\r\n\r\n\r\n\r\nRole Overview:\r\n \r\n\r\nEuro Latina Finance is seeking an M&A Analyst to join its execution team in São Paulo. This role offers the opportunity to work on high-profile transactions in Latin America, primarily Brazil and Colombia in a wide array of sectors. He/shell will work with our senior teams across different countries and will play a pivotal role in supporting deal execution, managing intern(s), and contributing to business development efforts.\r\n\r\nThis position is suited for an execution driven M&A professional who thrives in a fast paced, entrepreneurial environment and is keen to grow in a truly multicultural team.\r\n\r\nKey Responsibilities:\r\n\r\n1. Financial Analysis & Modeling\r\n•\tAnalyze companies’ financial statements\r\n•\tBuild and maintain detailed financial models \r\n\r\n2. Transaction Execution\r\n•\tSupport execution across different phases of M&A transactions\r\n•\tPrepare core transaction materials, including Teasers, CIMs, Management Presentations, Pitch Books, and investor/buyer lists.\r\n•\tConduct financial, strategic, and market analyses to support positioning and valuation\r\n•\tCoordinate due diligence processes, manage data rooms, and track Q&A with internal and external stakeholders.\r\n\r\n3. Client & Business Development Support\r\n•\tAssist in the preparation of proposals, pitch materials, and presentations for existing clients and prospects.\r\n•\tContribute to sector research, market updates, and strategic analyses to support origination efforts.\r\n\r\nManagement of Interns\r\n•\tSupervise and review intern(s)’ work, providing guidance and quality control\r\n\r\nWhy Join Euro Latina Finance?\r\n\r\n\r\n•\tGlobal and multicultural team based in three different locations across Latin America and Europe and led by its founder & CEO\r\n•\tGrowing company with a solid pipeline and deal flow perspective\r\n•\tVast array of sectors and mandates \r\n•\tOpportunity to work within a collegial culture that puts people first\r\n•\tPossibility to move to different offices within the firm in the future\r\n\r\nCompany description\r\nEstablished in 2010, Euro Latina Finance is an independent financial advisory firm specialized in cross-border transactions between Europe and Latin America.\r\nHeadquartered in Paris, with offices in São Paulo and Bogotá, Euro Latina Finance provides tailor-made M&A and strategic advice to a portfolio of blue-chip clients. The firm specializes in cross-border M&A transactions across a wide array of sectors between Europe/US and Latin America with values ranging from US$100mm – US$1bn+. \r\nSince its inception, Euro Latina Finance has advised c.30 successful transactions out of a total of c. 80 M&A projects.\r\nMore information: https://www.eurolatinafinance.com/ and https://www.eurolatinafinance.com/career",
-    "creationDate": "2026-08-24T11:55:10Z",
-    "missionStartDate": "2027-02-01T00:00:00",
-    "missionEndDate": "2027-11-01T00:00:00",
-    "startBroadcastDate": "2026-11-06T00:00:00",
-    "durationBroadcast": 30,
-    "endBroadcastDate": "2026-12-06T00:00:00",
-    "organizationId": 0,
-    "missionProfile": "Required:\n\n•\t2-4 year prior experience in M&A, preferably from a top-tier investment bank, a leading PE fund or a Transaction Services firm\n•\tTop academic performance in a leading Business or Engineering school\n•\tFluency in Portuguese, English and French\n•\tExcellent written and verbal communication skills\n•\tExcellent Excel / Power Point / Word skills\n\nPreferred:\n•\tPrior exposure to Latin America\n•\tFluency in Spanish\n\nPersonal Attributes\n\n•\tHighly motivated and proactive\n•\tStrong intellectual curiosity, attention to detail, and willingness to learn in a demanding environment.\n•\tSolid analytical thinking and with a strong sense of ownership\n•\tTeam oriented and able to thrive in Euro Latina Finance’s collaborative culture",
-    "countryId": "BR",
-    "countryName": "BRESIL",
-    "countryNameEn": "BRAZIL",
-    "reference": "VIE245372",
-    "contactFirstName": "",
-    "contactLastName": "",
-    "contactCivility": "",
-    "contactName": "Madame Marie LEDRU",
-    "indemnite": 2743.28,
-    "teleworkingAvailable": false,
-    "socialReach": false,
-    "idMotifDesactivationOffre": 0,
-    "contactEmail": "rh@eurolatinafinance.com",
-    "cityAffectation": "",
-    "idNomenclatureSecteur": null,
-    "externalJobId": "",
-    "contactURL": "",
     "dateCandidature": null
   },
   {
