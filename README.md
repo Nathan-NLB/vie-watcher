@@ -8,11 +8,60 @@ chaque nouvelle offre détectée.
 
 **[Voir la page de consultation (plus agréable à lire)](https://nathan-nlb.github.io/vie-watcher/)**
 
-Dernière vérification : **30/11/2026 09:31:03**, 90 offre(s) actuellement en ligne.
+Dernière vérification : **30/11/2026 09:45:55**, 91 offre(s) actuellement en ligne.
 
 Clique sur une offre ci-dessous pour dérouler la fiche de poste complète.
 
 ---
+
+<details>
+<summary><strong>VIE - Financial Systems Specialist (H/F)</strong> · AIRBUS · PEKIN, CHINE · 2 955,12 €/mois</summary>
+
+- **Entreprise :** AIRBUS
+- **Lieu :** PEKIN, CHINE
+- **Indemnité :** 2 955,12 €/mois
+- **Durée de la mission :** 24 mois (Du 1 mai 2027 au 1 mai 2029)
+- **Publiée le :** 30/11/2026
+- **Compatibilité avec ton profil :** 60 % — Le profil montre de solides compétences financières et un excellent niveau d'anglais adapté à un grand groupe comme Airbus, mais l'offre est très orientée vers les systèmes financiers, la gestion de projets IT et SAP, des domaines où l'expérience du candidat en contrôle de gestion traditionnel et Excel est moins spécifique.
+- **Lien vers l'offre :** [https://mon-vie-via.businessfrance.fr/offres/248889](https://mon-vie-via.businessfrance.fr/offres/248889)
+
+**Description du poste**
+
+Integrated in the Airbus China Finance function, the Finance Platform & Transformation team is responsible for maintaining financial systems, ensuring internal control, and supporting performance management.
+
+ACCOUNTABILITY 
+
+The VIE analyst will support the Finance Platform & Transformation team on the following activities:
+
+- Manage Financial system integration, automation projects, and contribute to the Artificial Intelligence initiative across the East regions.
+
+- Ensure level 1 user support for local systems (O2C / P2P / R2R processes, Travel & Expense system, etc.) covering the 3 divisions:
+
+      - Addressing in a timely manner users’ requests.
+
+      - Escalating all the questions / issues to the relevant Level 2 Central support teams.
+
+- Maintain local procedures and user guides.
+
+- Implement the Group Finance Transformation milestones at local level.
+
+- Hold an effective communication with local management in China / Central Finance Transformation team in France.
+
+**Profil recherché**
+
+You have the following skills and experience: 
+
+EDUCATION: Major in Finance, economics, accounting, business and/or IT.
+EXPERIENCE: Project management and SAP.
+CERTIFICATION: N/A.
+KNOWLEDGE / TECHNICAL SKILLS: Knowledge about business processes related to Record-to-Report, Order-to-Cash, Procure-to-Pay. Advanced level in Google Suite. Strong analytical and communication skills.
+In addition you are capable to demonstrate the following skills:
+
+ABILITIES: Team player in an international environment.
+DRIVER / VALUES: Reliable, curious, open minded.
+LANGUAGE: Fluent in English, knowledges in Chinese is a plus.
+
+</details>
 
 <details>
 <summary><strong>Contrôleur·euse de gestion (H/F)</strong> · MAISON KYKA · MOKA, MAURICE · 1 879,79 €/mois</summary>

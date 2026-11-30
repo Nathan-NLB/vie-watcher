@@ -780,5 +780,10 @@
     "lat": 19.4305338,
     "lon": -99.0640679
   },
-  "entreprise|plastiques du val de loire|san luis potosi|mexique": null
+  "entreprise|plastiques du val de loire|san luis potosi|mexique": null,
+  "entreprise|airbus|pekin|chine": null,
+  "ville|pekin|chine": {
+    "lat": 39.9057136,
+    "lon": 116.3912972
+  }
 }
