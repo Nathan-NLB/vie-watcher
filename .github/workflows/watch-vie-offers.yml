@@ -53,3 +53,26 @@ jobs:
           else
             echo "Aucun changement à enregistrer."
           fi
+
+      - name: Prévenir si la veille reste en panne
+        if: failure()
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          # Dernier passage réussi = dernier commit du robot sur la branche.
+          # Alerte seulement si la panne dure depuis 2 h ou plus, et une seule
+          # fois toutes les 6 h environ (passage de 00h, 06h, 12h ou 18h UTC).
+          last=$(git log -1 --format=%ct)
+          now=$(date +%s)
+          heures=$(( (now - last) / 3600 ))
+          hour=$(date -u +%H)
+          minute=$(date -u +%M)
+          if [ "$heures" -ge 2 ] && [ $(( 10#$hour % 6 )) -eq 0 ] && [ $(( 10#$minute )) -lt 15 ]; then
+            curl --silent --show-error \
+              -H "Title: Veille VIE en panne" \
+              -H "Priority: high" \
+              -d "Aucune lecture des offres réussie depuis ${heures} h. Les nouvelles offres ne sont plus détectées. Détails : onglet Actions du dépôt vie-watcher." \
+              "https://ntfy.sh/$NTFY_TOPIC" || true
+          else
+            echo "Pas d'alerte à envoyer maintenant (panne de ${heures} h, ${hour}h${minute} UTC)."
+          fi

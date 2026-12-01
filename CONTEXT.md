@@ -233,6 +233,25 @@ Correction : l'étape d'extraction du dépôt utilise désormais la dernière ve
 la branche (`ref: ${{ github.ref_name }}`). Le 9 novembre, un échec isolé venait
 d'une erreur 500 temporaire du site Business France (sans conséquence).
 
+## Blocage de l'API Business France (depuis le 30 novembre 2026, 12h45 UTC)
+
+Tous les passages échouent avec une erreur 403 « Ip Forbidden » : le serveur de
+l'API des offres (civiweb-api-prd.azurewebsites.net) refuse les connexions venant
+des serveurs d'hébergement (GitHub, et aussi l'environnement de Claude). Le site
+public, lui, répond. Ce n'est ni la clé, ni le compte, ni la fréquence : c'est une
+restriction posée côté Business France, sans correction possible dans le code.
+Aucune tentative de contournement n'a été faite. Pistes : attendre (blocage
+peut-être temporaire), ou faire tourner la vérification depuis la connexion
+personnelle de Nathan plutôt que depuis GitHub.
+
+Points à retenir :
+- cron-job.org ne signale que l'appel vers GitHub (204 = passage lancé), pas le
+  résultat de la veille : pendant ce blocage, il n'a donc envoyé aucun mail d'échec.
+  Les mails d'échec viennent de GitHub (adresse du compte GitHub).
+- Une étape « Prévenir si la veille reste en panne » du workflow envoie une
+  notification ntfy (priorité haute) si aucun passage n'a réussi depuis 2 h ou plus,
+  une fois toutes les 6 h environ (00h, 06h, 12h, 18h UTC).
+
 ## Préférences de Nathan à respecter
 
 - Ne sait pas coder du tout : tout expliquer simplement, étape par étape,
