@@ -251,6 +251,10 @@ Points à retenir :
 - Une étape « Prévenir si la veille reste en panne » du workflow envoie une
   notification ntfy (priorité haute) si aucun passage n'a réussi depuis 2 h ou plus,
   une fois toutes les 6 h environ (00h, 06h, 12h, 18h UTC).
+- Pause de cette alerte (sans toucher au code) : variable de dépôt `ALERTE_PANNE`
+  = `off` (GitHub, Settings, Secrets and variables, Actions, onglet Variables).
+  Pour la réactiver : supprimer la variable ou la remettre à autre chose que `off`.
+  Les notifications d'offres ne sont pas concernées.
 
 ## Préférences de Nathan à respecter
 
