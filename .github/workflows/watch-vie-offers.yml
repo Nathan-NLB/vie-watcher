@@ -55,7 +55,7 @@ jobs:
           fi
 
       - name: Prévenir si la veille reste en panne
-        if: failure()
+        if: failure() && vars.ALERTE_PANNE != 'off'
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: |
